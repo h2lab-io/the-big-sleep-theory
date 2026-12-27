@@ -2,7 +2,7 @@
 
 *The Big Sleep Theory: General Principles of Human Progress in the Age of AI*
 
-**[阅读全文](book/zh-CN/大睡理论：AI时代人类进步的一般原理.md)** · [阅读数学附录](math/zh-CN/人类进步的数学原理.md) · [下载中文版](#阅读中文版) · [English](README.md) · [H2 Lab](https://h2lab.io)
+**[阅读全文](book/zh-CN/大睡理论：AI时代人类进步的一般原理.md)** · [阅读数学附录](math/zh-CN/人类进步的数学原理.md) · [下载中文版](#阅读中文版) · [English](README.md) · [H2 Lab](https://h2lab.io/zh/)
 
 网上流传着一个梗。
 
@@ -68,7 +68,7 @@ H2 Lab 的研究员 H2何况当真了。
 
 ## 阅读中文版
 
-**[H2 Lab 官方网站 · https://h2lab.io](https://h2lab.io)**
+**[H2 Lab 官方网站 · https://h2lab.io/zh/](https://h2lab.io/zh/)**
 
 | 作品 | 版本 | PDF | EPUB | HTML | Markdown |
 | --- | --- | --- | --- | --- | --- |

@@ -2,7 +2,7 @@
 
 *General Principles of Human Progress in the Age of AI*
 
-**[Read Chapter 1](book/en/README.md)** · [Mathematical appendix](math/en/README.md) · [中文全书](book/zh-CN/大睡理论：AI时代人类进步的一般原理.md) · [中文介绍与下载](README.zh-CN.md) · [H2 Lab](https://h2lab.io)
+**[Read Chapter 1](book/en/README.md)** · [Mathematical appendix](math/en/README.md) · [中文全书](book/zh-CN/大睡理论：AI时代人类进步的一般原理.md) · [中文介绍与下载](README.zh-CN.md) · [H2 Lab](https://h2lab.io/en/)
 
 A meme has been making the rounds on the internet.
 
