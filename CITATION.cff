@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "引用全书请注明版本。单独引用《人类进步的数学原理》请参见 CITATION.md。"
+title: "大睡理论：AI时代人类进步的一般原理"
+authors:
+  - name: "H2何况（H2 Kuang）"
+version: "1.0.0"
+url: "https://github.com/h2lab-io/the-big-sleep-theory"
+preferred-citation:
+  type: book
+  title: "大睡理论：AI时代人类进步的一般原理"
+  authors:
+    - name: "H2何况（H2 Kuang）"
+  year: 2026
+  publisher:
+    name: "H2 Lab"
+  edition: "中文版 v1.0.0"
+  url: "https://github.com/h2lab-io/the-big-sleep-theory/tree/v1.0.0"
