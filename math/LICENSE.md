@@ -8,7 +8,7 @@
 
 可依协议署名，非商业复制、分享、翻译和改编。分享改编作品时请标明修改情况，保留来源、署名和许可链接。商业使用须另行取得授权。
 
-[许可说明](https://creativecommons.org/licenses/by-nc/4.0/) · [法律文本](https://creativecommons.org/licenses/by-nc/4.0/legalcode.zh-hans) · [原书](../../README.md) · [版权与授权](../../LICENSE.md)
+[许可说明](https://creativecommons.org/licenses/by-nc/4.0/) · [法律文本](https://creativecommons.org/licenses/by-nc/4.0/legalcode.zh-hans) · [原书](../README.md) · [版权与授权](../LICENSE.md)
 
 ---
 
@@ -20,4 +20,4 @@
 
 You may copy, share, translate and adapt it noncommercially. Credit the author, link to the source and license, retain notices and indicate changes. Commercial use requires separate permission.
 
-[Copyright and permissions](../../LICENSE.md#english) · [Translation guide](../../community/translations/README.md#english)
+[Copyright and permissions](../LICENSE.md#english) · [Translation guide](../community/translations/README.md#english)

@@ -10,8 +10,8 @@
 
 | 要使用的内容 | 可以做什么 | 何时须另行取得授权 |
 | --- | --- | --- |
-| [《大睡理论》正文](publications/book/LICENSE.md) | 按 CC BY-NC-ND 4.0 署名，以电子或纸质形式非商业分享原文 | 公开传播正文译本、改编本或其他演绎作品，以及商业使用 |
-| [《人类进步的数学原理》](publications/theory/LICENSE.md) | 按 CC BY-NC 4.0 署名，非商业分享、翻译、改编和研究，注明所作修改 | 商业使用 |
+| [《大睡理论》正文](book/LICENSE.md) | 按 CC BY-NC-ND 4.0 署名，以电子或纸质形式非商业分享原文 | 公开传播正文译本、改编本或其他演绎作品，以及商业使用 |
+| [《人类进步的数学原理》](math/LICENSE.md) | 按 CC BY-NC 4.0 署名，非商业分享、翻译、改编和研究，注明所作修改 | 商业使用 |
 | 完整合订本 | 原样非商业分享整本文件，保留署名、封面及两部分许可说明 | 公开传播含正文的整书译本、改编本，以及商业使用 |
 
 附录在合订本与独立版中适用同一许可。单独使用附录时，请保留与原书的出处关系。整本转发时无需拆分文件。
@@ -42,8 +42,8 @@
 
 | Material | What the license permits | When to request permission |
 | --- | --- | --- |
-| [Main text of The Big Sleep Theory](publications/book/LICENSE.md#english) | Share unadapted copies in print or electronically for noncommercial purposes under CC BY-NC-ND 4.0. | Before publicly sharing translations or other adaptations, or for commercial use. |
-| [Mathematical Principles of Human Progress](publications/theory/LICENSE.md#english) | Copy, share, translate and adapt the appendix for noncommercial purposes under CC BY-NC 4.0. | For commercial use. |
+| [Main text of The Big Sleep Theory](book/LICENSE.md#english) | Share unadapted copies in print or electronically for noncommercial purposes under CC BY-NC-ND 4.0. | Before publicly sharing translations or other adaptations, or for commercial use. |
+| [Mathematical Principles of Human Progress](math/LICENSE.md#english) | Copy, share, translate and adapt the appendix for noncommercial purposes under CC BY-NC 4.0. | For commercial use. |
 | Complete book | Share the original file noncommercially with its cover, credits and both license notices intact. | Before publicly sharing an adapted or translated edition that includes the main text, or for commercial use. |
 
 The appendix carries the same license in both editions. Credit the author, retain the copyright and license notices, link to the source and license, and identify changes, including previous changes. Please identify the original book when sharing the appendix. Do not imply endorsement by the author or H2 Lab.

@@ -1,5 +1,6 @@
 * text=auto eol=lf
-/publications/**/zh-CN/* -text
+/book/zh-CN/* -text
+/math/zh-CN/* -text
 *.pdf binary
 *.epub binary
 *.png binary

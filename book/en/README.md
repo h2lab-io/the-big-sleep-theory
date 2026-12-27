@@ -4,7 +4,7 @@
 
 H2 Kuang · [H2 Lab](https://h2lab.io)
 
-**English excerpt · Chapter 1** · [Full Chinese edition](../../../README.zh-CN.md#阅读中文版) · [Mathematical appendix in English](../../theory/en/README.md)
+**English excerpt · Chapter 1** · [Full Chinese edition](../zh-CN/大睡理论：AI时代人类进步的一般原理.md) · [Mathematical appendix in English](../../math/en/README.md)
 
 ## Before We Begin
 
@@ -89,6 +89,6 @@ This book is a preliminary account of my efforts to overcome that difficulty.
 
 ---
 
-[Mathematical Principles of Human Progress](../../theory/en/README.md) · [H2 Lab](https://h2lab.io)
+[Mathematical Principles of Human Progress](../../math/en/README.md) · [H2 Lab](https://h2lab.io)
 
-© 2026 H2 Kuang · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · [Licensing](../../../LICENSE.md#english) · [Translation guide](../../../community/translations/README.md#english)
+© 2026 H2 Kuang · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · [Licensing](../../LICENSE.md#english) · [Translation guide](../../community/translations/README.md#english)
