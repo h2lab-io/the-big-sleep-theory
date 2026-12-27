@@ -12,7 +12,7 @@
 | 质疑某个推导、给出反例、提出新问题 | [研究 Issue](https://github.com/h2lab-io/the-big-sleep-theory/issues/new?template=research.md) | 命题编号、成立条件、推导或可复核的例子 |
 | 更新[开放问题](research/open-questions/README.md)或补充[相关研究](research/related-research/README.md) | 索引 PR | 原始出处、作者、日期、关联问题和一句话说明 |
 | 分享[译本](community/translations/README.md)、[研究](community/research/README.md)或[项目](community/projects/README.md) | 索引 PR | 署名、版本、稳定链接、许可与简述 |
-| 申请正文翻译或商业授权 | [授权联络 Issue](https://github.com/h2lab-io/the-big-sleep-theory/issues/new?template=rights.md) | 仅填写可公开的合作意向 |
+| 申请正文翻译或商业授权 | [contact@h2lab.io](mailto:contact@h2lab.io) | 请说明作品、语种、地区、媒介及用途 |
 
 ## 提交一条索引
 
@@ -46,7 +46,7 @@ Issues and pull requests are welcome in English or Chinese.
 | Challenge a result or propose a question | [Research Issue](https://github.com/h2lab-io/the-big-sleep-theory/issues/new?template=research.md) | Reference number, assumptions, evidence and a reproducible example. |
 | Update [open questions](research/open-questions/README.md#english) or add [related research](research/related-research/README.md#english) | Index pull request | Author, date, source, related question and short summary. |
 | List a [translation](community/translations/README.md#english), [study](community/research/README.md#english) or [project](community/projects/README.md#english) | Index pull request | Credit, version, stable link, terms and a short description. |
-| Seek translation or commercial rights | [Permissions Issue](https://github.com/h2lab-io/the-big-sleep-theory/issues/new?template=rights.md) | Only information suitable for public discussion. |
+| Seek translation or commercial rights | [contact@h2lab.io](mailto:contact@h2lab.io) | Specify the work, language, territory, medium and intended use. |
 
 ### Index pull requests
 

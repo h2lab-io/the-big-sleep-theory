@@ -89,4 +89,6 @@ What did you put off learning for so long that AI eventually learned it for you?
 
 Please obtain permission before distributing a translation of the main text or making commercial use of either work. The appendix may be translated and shared noncommercially under its license.
 
-[Licensing](LICENSE.md#english) · [Translation guide](community/translations/README.md#english) · [Request permission](https://github.com/h2lab-io/the-big-sleep-theory/issues/new?template=rights.md)
+[Licensing](LICENSE.md#english) · [Translation guide](community/translations/README.md#english)
+
+For permissions and commercial inquiries, please contact [contact@h2lab.io](mailto:contact@h2lab.io).

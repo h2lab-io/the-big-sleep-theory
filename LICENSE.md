@@ -22,9 +22,13 @@
 
 自用、非商业阅读可以借助 AI 翻译。公开分享含正文的译本，即使免费，也需先获作者授权。仅翻译附录时，可按 CC BY-NC 4.0 非商业分享，注明作者、出处、许可及改动。详见[翻译指南](community/translations/README.md)。
 
-## 出版及合作
+## 出版与商业合作
 
-商业出版、印刷销售、商业译本、有声读物商业发行、影视改编等须另行取得授权。请通过 [授权联络 Issue](https://github.com/h2lab-io/the-big-sleep-theory/issues/new?template=rights.md) 联系作者，简述作品、语种、地区、媒介和用途。公开页面请勿上传合同、证件、报价或私人联系方式。
+商业出版、印刷销售、商业译本、有声读物商业发行、影视改编等须另行取得授权。
+
+授权及合作事宜，请联系 [contact@h2lab.io](mailto:contact@h2lab.io)。
+
+请简述拟使用的作品、语种、地区、媒介及用途。
 
 ## 仓库中的其他内容
 
@@ -56,7 +60,11 @@ You may use AI to translate the book for your own noncommercial reading. Before 
 
 ### Publishing and commercial inquiries
 
-[Request permission in English or Chinese](https://github.com/h2lab-io/the-big-sleep-theory/issues/new?template=rights.md). Identify the work, language, territory, medium and intended use. Commercial publishing, print sales, commercial translations, commercial audio distribution and screen adaptations require separate authorization. Issues are public. Leave out private contact details, prices, contracts and identity documents. Wait for the author to arrange follow-up. Opening an Issue does not grant permission.
+Commercial publishing, print sales, commercial translations, commercial audio distribution and screen adaptations require separate authorization.
+
+For permissions and commercial inquiries, please contact [contact@h2lab.io](mailto:contact@h2lab.io).
+
+Please specify the work, language, territory, medium and intended use.
 
 ### Other materials
 

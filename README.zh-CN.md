@@ -98,4 +98,6 @@ Markdown 供转换和研究使用，部分公式在 GitHub 预览中可能显示
 
 © 2026 H2何况（H2 Kuang）。正文采用 [CC BY-NC-ND 4.0](book/LICENSE.md)，附录采用 [CC BY-NC 4.0](math/LICENSE.md)。可按相应许可署名、非商业分享原版。公开传播正文译本或进行商业使用，请先联系作者取得授权。
 
+授权及合作事宜，请联系 [contact@h2lab.io](mailto:contact@h2lab.io)。
+
 [版权声明](LICENSE.md) · [如何引用](CITATION.md) · [版本记录](CHANGELOG.md) · [文件校验值](SHA256SUMS.txt)
