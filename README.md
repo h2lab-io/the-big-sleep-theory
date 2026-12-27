@@ -2,7 +2,7 @@
 
 *General Principles of Human Progress in the Age of AI*
 
-**[Read Chapter 1](book/en/README.md)** · [Mathematical appendix](math/en/README.md) · [中文全书](book/zh-CN/大睡理论：AI时代人类进步的一般原理.md) · [中文介绍与下载](README.zh-CN.md) · [H2 Lab](https://h2lab.io/en/)
+**[Read Chapter 1](https://h2lab.io/001/chapter-1)** · [Mathematical appendix](https://h2lab.io/001/math) · [中文全书](https://h2lab.io/001/book-zh) · [中文介绍与下载](README.zh-CN.md) · [H2 Lab](https://h2lab.io/en/)
 
 A meme has been making the rounds on the internet.
 
@@ -42,11 +42,11 @@ Over thirteen chapters, he worked out three laws of human progress, nine corolla
 
 For readers who have trouble falling asleep, the author has also provided 36 pages of mathematics.
 
-### [Mathematical Principles of Human Progress](math/en/README.md)
+### [Mathematical Principles of Human Progress](https://h2lab.io/001/math)
 
 For independent study.
 
-[Read the full appendix in English](math/en/README.md) · [Offline HTML](math/en/mathematical-principles-of-human-progress.html?raw=true) · [Chinese PDF · 36 pages](math/zh-CN/人类进步的数学原理-中文版.pdf?raw=true)
+[Read the full appendix in English](https://h2lab.io/001/math) · [Offline HTML](math/en/mathematical-principles-of-human-progress.html?raw=true) · [Chinese PDF · 36 pages](math/zh-CN/人类进步的数学原理-中文版.pdf?raw=true)
 
 ## Contents
 
@@ -64,16 +64,16 @@ For independent study.
 12. Adjustment to Freedom
 13. Reinforcements for the Future
 
-**Appendix** · [Mathematical Principles of Human Progress](math/en/README.md)
+**Appendix** · [Mathematical Principles of Human Progress](https://h2lab.io/001/math)
 
 ## Read the book
 
-The complete book is available in Chinese. The [opening and Chapter 1](book/en/README.md) and the [full mathematical appendix](math/en/README.md) are available in English. The remaining chapters are in preparation.
+The complete book is available in Chinese. The [opening and Chapter 1](https://h2lab.io/001/chapter-1) and the [full mathematical appendix](https://h2lab.io/001/math) are available in English. The remaining chapters are in preparation.
 
 | Work | Language | Version | Read |
 | --- | --- | --- | --- |
-| The Big Sleep Theory · Chapter 1 | English | Excerpt | [Start reading](book/en/README.md) |
-| Mathematical Principles of Human Progress | English | v1.0.0 | [Full appendix](math/en/README.md) · [Offline HTML](math/en/mathematical-principles-of-human-progress.html?raw=true) |
+| The Big Sleep Theory · Chapter 1 | English | Excerpt | [Start reading](https://h2lab.io/001/chapter-1) · [Markdown](book/en/README.md) |
+| Mathematical Principles of Human Progress | English | v1.0.0 | [Full appendix](https://h2lab.io/001/math) · [Markdown](math/en/README.md) · [Offline HTML](math/en/mathematical-principles-of-human-progress.html?raw=true) |
 | 大睡理论 · Complete book | 中文 | v1.0.0 | [PDF](book/zh-CN/大睡理论：AI时代人类进步的一般原理-中文版.pdf?raw=true) · [EPUB](book/zh-CN/大睡理论：AI时代人类进步的一般原理-中文版.epub?raw=true) · [HTML](book/zh-CN/大睡理论：AI时代人类进步的一般原理-中文版.html?raw=true) · [Markdown](book/zh-CN/大睡理论：AI时代人类进步的一般原理.md) |
 | 人类进步的数学原理 · Appendix | 中文 | v1.0.0 | [PDF](math/zh-CN/人类进步的数学原理-中文版.pdf?raw=true) · [EPUB](math/zh-CN/人类进步的数学原理-中文版.epub?raw=true) · [HTML](math/zh-CN/人类进步的数学原理-中文版.html?raw=true) · [Markdown](math/zh-CN/人类进步的数学原理.md) |
 
