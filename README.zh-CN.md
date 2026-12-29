@@ -72,12 +72,12 @@ H2 Lab 的研究员 H2何况当真了。
 
 | 作品 | 版本 | PDF | EPUB | HTML | Markdown |
 | --- | --- | --- | --- | --- | --- |
-| **大睡理论**（含完整附录） | v1.0.0 | [132 页](book/zh-CN/大睡理论：AI时代人类进步的一般原理-中文版.pdf?raw=true) | [下载](book/zh-CN/大睡理论：AI时代人类进步的一般原理-中文版.epub?raw=true) | [下载](book/zh-CN/大睡理论：AI时代人类进步的一般原理-中文版.html?raw=true) | [源码](book/zh-CN/大睡理论：AI时代人类进步的一般原理.md) |
-| **人类进步的数学原理**（独立附录） | v1.0.0 | [36 页](math/zh-CN/人类进步的数学原理-中文版.pdf?raw=true) | [下载](math/zh-CN/人类进步的数学原理-中文版.epub?raw=true) | [下载](math/zh-CN/人类进步的数学原理-中文版.html?raw=true) | [源码](math/zh-CN/人类进步的数学原理.md) |
+| **大睡理论**（含完整附录） | v1.1.0 | [142 页](book/zh-CN/大睡理论：AI时代人类进步的一般原理-中文版.pdf?raw=true) | [下载](book/zh-CN/大睡理论：AI时代人类进步的一般原理-中文版.epub?raw=true) | [下载](book/zh-CN/大睡理论：AI时代人类进步的一般原理-中文版.html?raw=true) | [源码](book/zh-CN/大睡理论：AI时代人类进步的一般原理.md) |
+| **人类进步的数学原理**（独立附录） | v1.1.0 | [36 页](math/zh-CN/人类进步的数学原理-中文版.pdf?raw=true) | [下载](math/zh-CN/人类进步的数学原理-中文版.epub?raw=true) | [下载](math/zh-CN/人类进步的数学原理-中文版.html?raw=true) | [源码](math/zh-CN/人类进步的数学原理.md) |
 
 Markdown 供转换和研究使用，部分公式在 GitHub 预览中可能显示不全。手机阅读推荐 EPUB。HTML 下载后可用浏览器离线打开。核对公式、页码或打印请用 PDF。
 
-[英文第一章](https://h2lab.io/001/chapter-1) · [英文数学附录全文](https://h2lab.io/001/math) · 英文全书正在准备中。
+[英文全书](https://h2lab.io/001/book-en) · [英文数学附录全文](https://h2lab.io/001/math-en)
 
 ## 有什么事，你一直拖着没学，最后 AI 替你学会了？
 

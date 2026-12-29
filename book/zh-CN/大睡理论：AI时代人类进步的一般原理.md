@@ -10,57 +10,45 @@ H2何况 · H2 Kuang
 
 H2 Lab · Institute of Human Progress
 
-中文版　https://h2lab.io
+中文版　v1.1.0　https://h2lab.io
 
 ---
 
 ## 关于本书的版权
 
-*Copyright and Licensing*
-
 **© 2026 H2何况（H2 Kuang）**
 
-本书著作权归作者所有。
+本书著作权归作者所有。电子版免费开放，欢迎阅读、分享、讨论与研究。正文与附录分别适用以下许可。
 
-本书电子版免费向公众开放。作者鼓励本书的阅读、分享、讨论与进一步研究。
+### 正文《大睡理论》· CC BY-NC-ND 4.0
 
-本书正文与附录分别采用以下许可协议。
-
-### 正文《大睡理论：AI时代人类进步的一般原理》
-
-采用知识共享 **署名—非商业性使用—禁止演绎 4.0 国际许可协议（CC BY-NC-ND 4.0）**。
-
-在遵守许可协议的前提下，读者可以自由复制和分享本书正文，包括以电子或纸质形式进行非商业性传播。
-
-公开传播正文的翻译、改编及其他演绎作品，须另行取得授权。
+署名—非商业性使用—禁止演绎。可非商业性分享未经改动的电子版或纸质版，也可为个人非商业阅读自行翻译。
 
 https://creativecommons.org/licenses/by-nc-nd/4.0/
 
-### 附录《人类进步的数学原理》
+### 附录《人类进步的数学原理》· CC BY-NC 4.0
 
-采用知识共享 **署名—非商业性使用 4.0 国际许可协议（CC BY-NC 4.0）**。
-
-在遵守许可协议的前提下，读者可以自由复制、分享、翻译、改编及开展进一步的非商业性研究。
+署名—非商业性使用。无论随书收录或单独发行，均可非商业性复制、分享、翻译、改编本附录及开展进一步研究。
 
 https://creativecommons.org/licenses/by-nc/4.0/
 
+### 分享与署名
+
+请署名、保留版权及许可声明，附原作与许可链接，标明改动并保留既有修改说明。许可不涵盖品牌标识的独立使用或仓库其他材料。不得暗示作者或 H2 Lab 背书，或将社区版本标为官方版本。
+
+非商业性分享完整原书时，请保留封面、署名和两份许可声明。
+
 ### 翻译与商业授权
 
-欢迎个人及机构参与本书其他语言版本的翻译与传播。正文译本的公开发行请事先联系作者取得授权。
+欢迎个人及机构参与其他语言版本的翻译与传播。公开传播正文译本（含 AI 辅助翻译）、改编及其他演绎作品，即使免费，也须事先取得作者授权。
 
-本书的商业使用，包括但不限于出版发行、印刷销售、翻译、有声读物制作与发行、影视改编等，须另行取得授权。
+正文与附录的商业使用，包括商业出版发行、印刷销售、商业翻译、有声读物制作与发行、影视改编等，须另行取得授权。具体许可范围以相应协议全文为准。
 
-具体授权范围以相应许可协议全文为准。
+contact@h2lab.io
 
-### 获取本书
-
-本书的最新版本、勘误、开放问题及相关研究，可通过以下渠道获取。
-
-**H2 Lab · Institute of Human Progress**
+https://h2lab.io/zh/copyright/
 
 https://h2lab.io
-
-**GitHub**
 
 https://github.com/h2lab-io/the-big-sleep-theory
 
@@ -233,31 +221,61 @@ https://github.com/h2lab-io/the-big-sleep-theory
 
 ---
 
-假设你需要AI帮你写一份周报。
+为了见识一下当时最好的AI究竟有多大本事，我花了20美元，订阅了ChatGPT。
 
-你对AI说，帮我写一份周报。
+有免费的。
+
+但我觉得，应该给AI一个公平的机会。
+
+我输入了两个字。
+
+“你好。”
+
+“你好！今天有什么可以帮你的吗？”
+
+我坐在电脑前，想了一会儿。
+
+本来是打算由我出难题的。
+
+最后，我打开Google，输入了我的第一个问题。
+
+“我应该问ChatGPT什么？”
+
+我想，也许应该买200美元的那个。
+
+---
+
+有一段时间，我十分担心AI会抢走我的工作。
+
+可我怎么也没法让它把我的活儿干了。
+
+哪怕先接手星期五下午的工作也好。
+
+星期五下午，我要写周报。
+
+“帮我写一份周报。”
 
 这句话叫 Prompt。
 
 AI写得不太好。
 
-于是，你又花了半个小时，告诉它应该怎么写这份周报。
+我又花了半个小时，告诉它这份周报应该怎么写。
 
 这叫 Prompt Engineering。
 
-后来你发现，AI之所以写不好你的周报，主要是因为它不知道你这个星期干了些什么。
+后来我发现，AI之所以写不好我的周报，主要是因为它不知道我这个星期干了些什么。
 
-于是，你决定让它在写周报之前，先去查阅你的工作记录。
+于是，我决定让它在写周报之前，先去查阅我的工作记录。
 
 这里就可能用到上一章提到的RAG、知识库和向量数据库。
 
-当然，如果你自己也不太清楚这个星期干了些什么，事情就会稍微复杂一些。
+当然，如果我自己也不太清楚这个星期干了些什么，事情就会稍微复杂一些。
 
 ---
 
-再后来，你觉得每个星期都要亲自告诉AI帮你写一份周报，实在是一件非常麻烦的事情。
+再后来，我觉得每个星期都要亲自告诉AI帮我写一份周报，实在是一件非常麻烦的事情。
 
-于是，你养了一只龙虾。
+于是，我养了一只龙虾。
 
 为了便于那些一直以实际行动支持大睡猜想的读者理解，以下我们统一将 OpenClaw 称为龙虾。
 
@@ -693,7 +711,7 @@ AI也不会做。
 
 # 当AI学会一项技能的时候，
 
-# 你有可能同时学会这项技能。
+# 你有可能同时就会做这件事了。
 
 ---
 
@@ -791,6 +809,12 @@ AI也不会做。
 
 *Intelligence at One’s Disposal*
 
+为办成一件事，一个人所能调动的全部智能。
+
+包括他自己的。
+
+---
+
 ### 大睡第一定律
 
 *The First Law of the Big Sleep Theory*
@@ -817,11 +841,19 @@ $I_2$，我能请来帮忙的人。
 
 $I_3$，我能调用的AI。
 
-为简化计算，先假定各项可以直接相加。
+后两项，以下统称外部智能。
 
 $$
-I=I_1+I_2+I_3
+I=\Phi(I_1,I_2,I_3)
 $$
+
+$\Phi$ 表示这三项凑到一起，究竟能派上多大用场。
+
+我会做动画。老王也会做动画。
+
+至于我们俩能不能同时做两部动画。
+
+得看我忙不忙。
 
 据此，人类至少有以下三种提高个人能力的途径。
 
@@ -909,7 +941,7 @@ $$
 
 *The Third Corollary to the First Law of the Big Sleep Theory*
 
-**提高AI智能体的能力，同样可以提高自己的能力。**
+**提高AI的智能，同样可以提高自己的能力。**
 
 ---
 
@@ -1060,24 +1092,26 @@ AI已经升级了。
 # 人的能力增量，取决于其可支配智能的增量。
 
 $$
-\Delta C\approx k\Delta I
+\mathrm d C=k\,\mathrm d I
 $$
 
-*纯享催眠微分版，请见《人类进步的数学原理》附录 C.4。*
+*纯享催眠微分版，请见《人类进步的数学原理》附录 C.4、C.5。*
 
 ---
 
-中间那个约等号，表示我只算了个大概。
+小写的 $d$，表示微分。姑且把它理解为一点点变化。
 
-两边的三角形，表示增量。
+用来表示我的进步，十分贴切。
 
-为了计算我昨天晚上的进步，只需要用今天早上的我，减去昨天晚上的我。
+左边是我多了多少本事。右边是我多出来的可支配智能，乘以智能转化系数 $k$。
+
+同样多给我一点智能，究竟能长多少本事，得看我原来有多少。
+
+至于整个晚上我究竟进步了多少，算法倒很简单。
+
+用今天早上的我，减去昨天晚上的我。
 
 ---
-
-左边是我多了多少本事。右边用我多出来的可支配智能，乘以智能转化系数 $k$。
-
-就这几道题，姑且把 $k$ 当作常数。
 
 昨晚，我的可支配智能有三个可能的增长来源。
 
@@ -1093,19 +1127,7 @@ $$
 
 群里的朋友虽然一夜没睡，倒也没有一位知道我打算考哪几道题。
 
-仍按上次的算法。
-
-$$
-\Delta I=\Delta I_1+\Delta I_2+\Delta I_3
-$$
-
-代入本人及各位群友一夜的研究成果。
-
-$$
-\Delta I=0+0+\Delta I_3
-$$
-
-第三项是AI的进步。
+只剩下第三项了。
 
 ---
 
@@ -1113,11 +1135,19 @@ $$
 
 *The First Corollary to the Second Law of the Big Sleep Theory*
 
-**即使本人停止学习，个人能力仍有可能增长。**
+**即使自身智能没有增长，人的能力仍有可能增长。**
+
+$$
+\boxed{\mathrm d I_1=0,\quad\mathrm d I>0\ \Longrightarrow\ \mathrm d C>0}
+$$
+
+*此处取 $k>0$。见附录 C.6.1。*
 
 ---
 
-这意味着，在我错过了一次难得的学习机会、呼呼大睡的昨天晚上，我个人的能力也取得了相当大的进步。
+换句话说。
+
+**人睡着了，本事也可能见长。**
 
 ---
 
@@ -1131,45 +1161,39 @@ $$
 
 ## 地球自转的经济学意义
 
-在研究大睡理论的过程中，有一个问题一直困扰着我。
+研究睡觉的收益，有必要先研究一下我们睡觉的这颗星球。
 
-为什么大睡理论会在中文互联网得到如此广泛的传播？
-
-有人认为，这与中国传统文化中的道家思想有着密切的关系。
-
-有人认为，这是当代年轻人对内卷竞争的一种反思。
-
-还有人认为，这与近年来流行的躺平文化有关。
-
-我认为，以上观点都有一定的道理。
-
-但他们似乎都忽略了一个十分重要的因素。
-
-地球自转。
+它会转。
 
 ---
 
-由于地球自转以及时区的存在，中国在发展大睡理论方面拥有得天独厚的自然条件。
+十分庆幸的是，东西半球都有AI实验室。
 
-以美国旧金山为例。
+东半球的网民陆续下线，准备睡觉的时候，西半球的AI研究人员正在上班。
 
-冬天，当北京时间晚上11点，中国网民准备进入睡眠的时候，当地时间恰好是早上7点。
+一边逐渐进入深度睡眠。
 
-OpenAI和Anthropic的科研人员陆续起床，洗漱，吃早饭，喝咖啡，准备开始一天的工作。
+另一边逐渐进入深度思考。
 
-当中国网民逐渐进入深度睡眠的时候，美国的AI则逐渐进入深度思考。
+十二小时以后，西半球的网民陆续下线，准备睡觉。
 
-双方的工作时间几乎没有任何冲突。
+东半球的AI研究人员正在上班。
+
+其中有几位，就是十二小时以前，刚被我们安排去睡觉的。
 
 ---
 
-更为难得的是，第二天早上，当我们结束睡眠，准备开始工作的时候，他们甚至还没有下班。
+地球自转这件事，已经有些年头了。
 
-这使我们有机会在第一时间检验他们当天的工作成果。
+最近才有的事情是，OpenAI、DeepSeek、Anthropic、MiniMax、Google、Meta，以及Kimi和通义千问的研发团队，都在争着用更少的时间、更低的价格，替我们干更多的活。
 
-如果发现有什么问题，还可以及时向他们反馈。
+这对一位普通睡眠者来说，有一个十分重要的好处。
 
-从而避免耽误他们第二天的工作。
+睡到半夜，竞争还在继续。
+
+**AI研究可以一天进行24小时。**
+
+**我不必。**
 
 ---
 
@@ -1205,13 +1229,21 @@ OpenAI和Anthropic的科研人员陆续起床，洗漱，吃早饭，喝咖啡�
 
 *The Second Corollary to the Second Law of the Big Sleep Theory*
 
-# 技术进步越快，
+**外部智能增长得越快，人的能力增量就可能越大。**
 
-# 睡觉的收益越高。
+$$
+\boxed{\frac{\partial\,\Delta C}{\partial v}>0}
+$$
+
+*这里的 $v$ 是外部智能的增长速度。比较时，起点、时长和调用条件相同，新增智能能派上用场。见附录 C.6.1。*
 
 ---
 
-这一发现也从理论上解释了，为什么近年来，每当我看到OpenAI、Google、Anthropic宣布进一步增加科研投入、扩大招聘规模的时候，都会感到由衷的高兴。
+将这条推论应用于本人所从事的研究领域。
+
+# AI进步越快，睡觉的收益越高。
+
+这就解释了，为什么近年来，每当我听说世界上又有一家AI实验室要招人，都会感到由衷的高兴。
 
 他们越努力。
 
@@ -1274,7 +1306,7 @@ OpenAI和Anthropic的科研人员陆续起床，洗漱，吃早饭，喝咖啡�
 
 换算到一半，我发现了一个问题。
 
-以美国纽约为例。
+以纽约为例。
 
 **表6-2　DeepSeek API部分优惠时段跨时区对照表（冬令时）**
 
@@ -1286,7 +1318,7 @@ OpenAI和Anthropic的科研人员陆续起床，洗漱，吃早饭，喝咖啡�
 | 次日04:00 | 15:00 | 50% |
 | 次日06:00 | 17:00 | 50% |
 
-一位美国程序员早上9点到达办公室，打开电脑，喝上一杯咖啡，开始享受DeepSeek提供的半价服务。
+一位纽约的程序员早上9点到达办公室，打开电脑，喝上一杯咖啡，开始享受DeepSeek提供的半价服务。
 
 一直到下午5点下班。
 
@@ -1306,19 +1338,23 @@ OpenAI和Anthropic的科研人员陆续起床，洗漱，吃早饭，喝咖啡�
 
 ---
 
-这项发现进一步拓展了大睡理论的应用范围。
+上一章，我用了不少篇幅，研究如何利用别人的智能。
 
-在中国网民睡觉的时候，美国程序员可以享受中国AI提供的半价服务。
-
-在美国科研人员工作的时候，中国网民可以安心睡觉，等待美国AI的进一步发展。
-
-这是一种十分理想的国际分工。
-
-在当前复杂的国际形势下，能够找到这样一个双方均可以接受的合作领域，实属不易。
+至于如何利用别人的睡眠，我研究得很不够。
 
 ---
 
-为了亲自验证睡眠套利的可行性，我决定进行一次小规模的实验。
+我原先计算睡后收入的时候，一天只算了8个小时。
+
+漏算了我醒着的那16个小时。
+
+由于地球自转，任何时候，地球上总有人在睡觉。
+
+从理论上说，睡眠套利市场每天开市24小时。
+
+---
+
+为了验证睡眠套利的可行性，我决定亲自做个实验。
 
 当天晚上23:00，我将一批需要处理的资料交给了AI，详细说明了工作要求、交付标准以及需要注意的事项。
 
@@ -1360,9 +1396,35 @@ AI在前一天晚上23:03，给我留下了一条消息。
 
 ---
 
-根据大睡第二定律推论二，技术进步越快，睡觉的收益越高。
+按照这个标准，我检查了一下自己长期持有的两个头寸。
 
-遗憾的是，迄今为止，我们对睡后收入的研究，仍然停留在定性分析阶段。
+**做多AI。**
+
+**做空睡眠。**
+
+白天，我逢人就说，AI进步得实在太快了。
+
+晚上，我熬夜追赶它。
+
+---
+
+最近，我对其中的第二项投资产生了一些疑问。
+
+既然我如此坚信AI很快就能学会这件事，为什么凌晨两点，我还在学？
+
+我依然看好AI。
+
+我只是打算调整一下投资策略。
+
+能不能通过睡大觉，做多AI？
+
+### Long AI by Long Sleep
+
+---
+
+在正式作出投资决定以前，我想先了解一下这项投资的收益率。
+
+根据大睡第二定律推论二，AI进步越快，睡觉的收益越高。
 
 至于究竟有多高。
 
@@ -1408,6 +1470,12 @@ $$
 
 两项收益率都以期初的本事为基数。要是起初一点儿也不会，就直接比现在谁会得多。
 
+我并不怀疑学习的价值。
+
+我怀疑的是Alpha。
+
+---
+
 这一计算方法十分简单。
 
 困难主要集中在数据采集方面。
@@ -1442,11 +1510,37 @@ $$
 
 可惜，参加这次实验的是今年的老王。
 
+---
+
 ### 大睡第二定律推论三
 
 *The Third Corollary to the Second Law of the Big Sleep Theory*
 
-**个人能力的增长，并不意味着个人竞争优势的增长。**
+**调动外部智能，可能比提高自身智能带来更大的能力增量。**
+
+---
+
+我这一年的进步，哪怕AI的贡献比我大，我也可以接受。
+
+我一直希望能排除的，是另外一种情况。
+
+$$
+\boxed{R_T>0\ \not\Rightarrow\ \alpha_{BS}\geq0}
+$$
+
+比如，明年这个时候，我向各位汇报过去一年的学习成果。
+
+**我努力了。**
+
+**我进步了。**
+
+**我跑输了睡眠。**
+
+*关于越学越不如没学的算例，见附录 C.7。*
+
+至于老王，我对这次实验的要求要低一些。
+
+能不能赢他？
 
 ---
 
@@ -1508,7 +1602,7 @@ $$
 
 ---
 
-令人欣慰的是，有一家美国公司，在我完全不知情的情况下，已经为这项研究准备了大量的样本。
+令人欣慰的是，有一家公司，在我完全不知情的情况下，已经为这项研究准备了大量的样本。
 
 Anthropic（音：俺是啰哔客）。
 
@@ -1524,11 +1618,13 @@ Anthropic也作出了一些努力。
 
 ---
 
-出于对人类未来的种种考虑，Anthropic[主动采取了一系列措施](https://www.anthropic.com/threat-intelligence-report-september-2026)，限制中国大陆的网民使用其产品。
+出于对人类未来的种种考虑，Anthropic主动采取了一系列措施，限制某些人使用Claude，也限制Claude替人做某些事。
+
+至于哪些人、哪些事，Anthropic也一并替人类考虑了。
 
 而且，随着技术的不断进步，这些措施也在不断地进步。
 
-这使得相当一部分中国网民，在完全不了解大睡理论的情况下，就已经开始了大规模的实践。
+不少人还没听说过大睡理论，就被安排参加了实践。
 
 而且坚持得非常好。
 
@@ -1538,7 +1634,7 @@ Anthropic也作出了一些努力。
 
 ---
 
-有些朋友认为，他们为此错过了太多东西。
+一些能用上Claude的网友认为，这些人错过了太多东西。
 
 我仔细回顾了一下。
 
@@ -1552,7 +1648,13 @@ Anthropic也作出了一些努力。
 
 也错过了若干次关于人类即将灭绝的警告。
 
-以及封号、[申请但不退款](https://www.anthropic.com/legal/consumer-terms)。
+还有因违反服务条款而被[封号](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals)的机会。
+
+按Anthropic的[服务条款](https://www.anthropic.com/legal/consumer-terms)，付费用户因违规被终止服务，无权获得退款。
+
+他们连这项服务也错过了。
+
+**申请但不退款。**
 
 ---
 
@@ -1564,13 +1666,11 @@ Anthropic是一家十分关注人类命运的AI公司。
 
 但不幸的是，相当一部分人类都错过了这家公司的产品。
 
-为了表达对这家公司的特殊感情，网友们亲切地称之为：
+我建议在这家公司的名字前面，加三个字母。
 
 ### Misanthropic
 
 *adj. 厌恶人类的。*
-
-其中一位网友，名叫埃隆·马斯克。
 
 ---
 
@@ -1684,11 +1784,9 @@ Anthropic正在内部试行一项为期14天的等待制度。
 
 # 第九章 如何科学地评价AI
 
-如果你是一名医生，我建议你尝试让AI回答几个医学问题。
-
-如果你是一名律师，可以让它分析几个法律案例。
-
-如果你是一名会计师，可以让它帮你处理几笔账目。
+如果你是一名医生，请让AI回答几个医学问题。  
+如果你是一名律师，请让它分析几个法律案例。  
+如果你是一名会计师，请让它帮你处理几笔账目。
 
 请尽量选择一些你十分熟悉的问题。
 
@@ -2578,9 +2676,9 @@ $$
 
 ---
 
-### 大睡第三定律推论三
+### 时间收益相对原理
 
-*The Third Corollary to the Third Law of the Big Sleep Theory*
+*The Principle of Relative Returns on Time*
 
 $$
 \boxed{
@@ -2636,6 +2734,38 @@ $$
 老王说，这你得问他本人。
 
 在非同行评议的研究中，我还是第一次获得如此准确的专家推荐。
+
+
+我又翻了一遍大睡第三定律。
+
+同样是写8小时程序。
+
+星期五，这8小时用来干什么，公司说了算。
+
+星期六，他说了算。
+
+---
+
+### 大睡第三定律推论三
+
+*The Third Corollary to the Third Law of the Big Sleep Theory*
+
+**人的自由，在于自己决定如何分配不变的时间成本。**
+
+$$
+\boxed{
+\begin{gathered}
+0\leq T_d\leq T_{\mathrm{cost}}=\mathrm{const.}\\[6pt]
+F=g(T_d)
+\end{gathered}
+}
+$$
+
+---
+
+这24小时，你非花掉不可。
+
+**怎么花，是你的自由。**
 
 ---
 
@@ -2752,7 +2882,7 @@ Anthropic不但努力提高自己的 $\alpha$，还在非常努力地研究如�
 
 尤其是几家AI公司的技术进步速度。
 
-根据第三定律，我还有机会获得更多的可支配时间。
+根据第三定律，即使还是那一个下午，我也有机会获得更多的自由。
 
 ---
 
@@ -2789,6 +2919,10 @@ $$
 *Hibernation*
 
 通过大幅降低人体的新陈代谢水平，将一部分人输送到未来。
+
+有些人到未来去，是为了请未来的人解决今天还解决不了的问题。
+
+还有些人到未来去，是为了帮未来的人解决问题。
 
 增援未来。
 
@@ -2908,7 +3042,7 @@ AI已经开始做湿实验了。
 
 ### 增援未来。
 
-### 给未来的自己，也给自己的未来一个机会，增援现在。
+### 给未来的自己，也给未来一个机会，增援现在的你。
 
 ---
 
@@ -2976,7 +3110,7 @@ If you learn slowly enough, you won’t have to learn most of what you set out t
 
 **D.7　个体能力 · Individual Capability**　在给定任务、资源上限、时间和验收标准下，个体可重复实现的合格产出。达到预定门槛且结果可独立核验，即记为「会做」。
 
-**D.8　可支配智能 · Intelligence at One’s Disposal**　针对指定任务，个体实际能调动的自身、他人及 AI 的智能。第一轮分配决定哪些外部能力可被调用。
+**D.8　可支配智能 · Intelligence at One’s Disposal**　针对指定任务，个体实际能调动的自身、他人及 AI 的智能。第一轮分配决定哪些外部能力可被调用。其中实际可调用的他人智能与AI智能合称外部智能。
 
 **D.9　可支配时间 · Time at One’s Disposal**　个体有权且有条件自主安排的时间。第二轮分配决定节省的时间归谁安排。总时长与可用于特定活动的时长分别记账。
 
@@ -2992,6 +3126,8 @@ If you learn slowly enough, you won’t have to learn most of what you set out t
 | $I,\Phi$ | 可支配智能及其合成函数 | 同一任务下的指标，须独立于产出测量 |
 | $C,f,k$ | 能力、能力函数、智能转化系数 | 如合格件每小时，$k$ 的量纲为能力除以智能 |
 | $t,\Delta$ | 时点、有限变化 | $\Delta X=X_b-X_a$ |
+| $v,m_j$ | 外部增长速度、第 $j$ 项的边际贡献 | 固定增长方向及投入尺度，见 §C.6 |
+| $T_{\mathrm{cost}},T_{\mathrm{return}}$ | 时间成本与时间收益 | 分别按时长与效用计量，见 D.11 |
 | $R_T,R_{BSB},\alpha_{BS}$ | 全部收益率、基准收益率、超额收益 | 无量纲，百分率之差报百分点 |
 | $T,T_s,T_a$ | 物理时长、节省时长、被重新安排的时长 | 同一时间单位 |
 | $T_d,T_d(x)$ | 自主时长、活动 $x$ 可用时长 | $0\le T_d(x)\le T_d\le T$ |
@@ -3009,203 +3145,196 @@ If you learn slowly enough, you won’t have to learn most of what you set out t
 
 *Laws, Corollaries and Principles*
 
-## 大睡三定律
+## 三条基本定律
 
-*The Three Laws of the Big Sleep Theory*
+*The Three Fundamental Laws*
+
+第三定律在总览中采用时长模型。一般式见 L.3。
 
 $$
 \boxed{\begin{aligned}
 \mathrm{I}\qquad C &= f(I) \\[6pt]
-\mathrm{II}\qquad \mathrm d C &= f'(I)\,\mathrm d I \approx k\,\mathrm d I \\[6pt]
+\mathrm{II}\qquad \mathrm d C &= f'(I)\,\mathrm d I = k\,\mathrm d I \\[6pt]
 \mathrm{III}\qquad F &= g(T_d)
 \end{aligned}}
 $$
 
-### L.1　大睡第一定律
-
-*The First Law of the Big Sleep Theory*
+### L.1　能力定律 · The Law of Capability
 
 **人的能力，取决于其可支配的智能。**
 
-Your capabilities depend on the intelligence at your disposal.
+One’s capabilities depend on the intelligence at one’s disposal.
 
 $$
 I=\Phi(I_1,I_2,I_3),\qquad C=f(I).\tag{L.1}
 $$
 
-可加情形下，$I=I_1+I_2+I_3$。见 §C.1、§C.2。
+固定任务、验收标准与资源上限。合成函数 $\Phi$ 允许投入之间重叠、替代或互补。可加模型只是一个特例，见 §C.1。
 
-### L.2　大睡第二定律
-
-*The Second Law of the Big Sleep Theory*
+### L.2　能力增长定律 · The Law of Capability Growth
 
 **人的能力增量，取决于其可支配智能的增量。**
 
-The change in your capabilities depends on the change in the intelligence at your disposal.
+Gains in one’s capabilities depend on gains in the intelligence at one’s disposal.
 
 $$
-\mathrm d C=f'(I)\,\mathrm d I\approx k\,\mathrm d I.\tag{L.2}
+\boxed{\mathrm d C=k\,\mathrm d I},\qquad k=f'(I).\tag{L.2}
 $$
 
-固定可微的能力函数 $f$，由 L.1 取微分。取参考点 $I_a$，记 $k=f'(I_a)$。当区间内 $f'$ 的变化可忽略时，$\Delta C\approx k\Delta I$。若 $f'$ 恒为 $k$，则取等号。见 §C.4、§C.5。
+固定可微函数 $f$。微分关系在考察点精确成立，斜率 $k$ 可以随 $I$ 改变。有限增量见 §C.4，跳跃情形见 §C.5。
 
-### L.3　大睡第三定律
-
-*The Third Law of the Big Sleep Theory*
+### L.3　自由定律 · The Law of Freedom
 
 **人的自由，取决于其可支配的时间。**
 
-Your freedom depends on the time at your disposal.
+One’s freedom depends on the time at one’s disposal.
 
 $$
-T_d(x)=h_x(T,I),\qquad F=g(T_d(x)).\tag{L.3}
+F=G(\mathcal S).\tag{L.3}
 $$
 
-总式按自主总时长计。上式固定支配权，按单项活动 $x$ 计。两种简式均假定所选时长足以确定可行安排集。见 §C.8、§C.12。
+一般情形下，自由取决于可行安排的集合。只有当时长足以确定相关选择时，才可以简化为
+
+$$
+F=g(T_d).\tag{L.3a}
+$$
+
+固定权限和其他约束，活动 $x$ 的可用时长为
+
+$$
+T_d(x)=h_x(T,I).\tag{L.3b}
+$$
+
+第十章考察总共能支配多少时间，第十一章考察其中有多少能用来做某件事。总时长不变，可行安排仍可能增加。见 §C.8、§C.12。
 
 ## 定律推论 · Corollaries
 
-### L.1.1　大睡第一定律推论一
+前两组推论固定任务。L.1.1 至 L.1.3 各自固定其余投入，并假定转化斜率和合成函数对相应投入的偏导数均为正。超出该范围，边际贡献可能为零或变号。第三组推论固定考察时段。下文的“可能”表示模型中存在相应情形。
 
-*The First Corollary to the First Law of the Big Sleep Theory*
+### L.1.1　自身智能 · Personal Intelligence
 
 **提高自己的智能，可以提高自己的能力。**
 
-When you learn, your capabilities can grow.
+One’s own intelligence can enhance one’s capabilities.
 
 $$
-\boxed{\Delta I_1>0\ \Longrightarrow\ \Delta C>0}\tag{L.1.1}
+\frac{\partial C}{\partial I_1}=f'(I)\Phi_1>0\tag{L.1.1}
 $$
 
-§C.3 · 固定其余投入，自身智能的边际贡献为正。
+§C.3 · 自身智能对指定任务的能力具有正的边际贡献。
 
-### L.1.2　大睡第一定律推论二
-
-*The Second Corollary to the First Law of the Big Sleep Theory*
+### L.1.2　他人智能 · Others’ Intelligence
 
 **提高他人的智能，也可以提高自己的能力。**
 
-When others learn, your capabilities can grow.
+Others’ intelligence can enhance one’s capabilities.
 
 $$
-\boxed{\Delta I_2>0\ \Longrightarrow\ \Delta C>0}\tag{L.1.2}
+\frac{\partial C}{\partial I_2}=f'(I)\Phi_2>0\tag{L.1.2}
 $$
 
-§C.3 · 固定其余投入，他人智能可供调用，边际贡献为正。
+§C.3 · 可调动的他人智能对指定任务的能力具有正的边际贡献。
 
-### L.1.3　大睡第一定律推论三
+### L.1.3　人工智能 · Artificial Intelligence
 
-*The Third Corollary to the First Law of the Big Sleep Theory*
+**提高AI的智能，同样可以提高自己的能力。**
 
-**提高AI智能体的能力，同样可以提高自己的能力。**
-
-When an AI agent improves, your capabilities can grow.
+AI’s intelligence can enhance one’s capabilities.
 
 $$
-\boxed{\Delta I_3>0\ \Longrightarrow\ \Delta C>0}\tag{L.1.3}
+\frac{\partial C}{\partial I_3}=f'(I)\Phi_3>0\tag{L.1.3}
 $$
 
-§C.3 · 固定其余投入，升级后的 AI 可供调用，边际贡献为正。
+§C.3 · 可调用的AI智能对指定任务的能力具有正的边际贡献。
 
-### L.2.1　大睡第二定律推论一
+### L.2.1　自身智能不变时的能力增长 · Capability Gains Without Personal Intelligence Growth
 
-*The First Corollary to the Second Law of the Big Sleep Theory*
+**即使自身智能没有增长，人的能力仍有可能增长。**
 
-**即使本人停止学习，个人能力仍有可能增长。**
-
-Your capabilities can grow even while you take a break from learning.
+One may gain in capability without a gain in one’s own intelligence.
 
 $$
-\boxed{\Delta I_1=0,\quad \Delta I_2+\Delta I_3>0\ \Longrightarrow\ \Delta C>0}\tag{L.2.1}
+\boxed{\mathrm d I_1=0,\quad\mathrm d I>0\ \Longrightarrow\ \mathrm d C>0}\tag{L.2.1}
 $$
 
-§C.6 · 可加模型，能力严格递增。
+取 $k>0$。可行的变化方向见 §C.6.1。
 
-### L.2.2　大睡第二定律推论二
+### L.2.2　外部智能的增长速度 · The Rate of External Progress
 
-*The Second Corollary to the Second Law of the Big Sleep Theory*
+**外部智能增长得越快，人的能力增量就可能越大。**
 
-**技术进步越快，睡觉的收益越高。**
-
-The faster technology advances, the greater the return on sleep.
+The faster external intelligence grows, the greater the potential gains in capability.
 
 $$
-\boxed{v_b>v_a\ \Longrightarrow\ R_{BSB}(v_b)>R_{BSB}(v_a)}\tag{L.2.2}
+\boxed{\frac{\partial\,\Delta C}{\partial v}>0}\tag{L.2.2}
 $$
 
-§C.6–C.7 · 同期、同起点，固定能力函数与调用比例，边际贡献为正。
+固定起点、时长、调用条件及合成与转化函数。沿同一外部增长方向比较速度 $v$，要求该方向的边际贡献在比较区间内为正。见 §C.6.1。
 
-### L.2.3　大睡第二定律推论三
+### L.2.3　不同策略的收益 · Returns to Alternative Strategies
 
-*The Third Corollary to the Second Law of the Big Sleep Theory*
+**调动外部智能，可能比提高自身智能带来更大的能力增量。**
 
-**个人能力的增长，并不意味着个人竞争优势的增长。**
-
-A gain in capability need not give you a greater competitive advantage.
+One may gain more from external intelligence than from developing one’s own.
 
 $$
-\boxed{\Delta C_i>0\ \not\Rightarrow\ \Delta(C_i-C_j)>0}\tag{L.2.3}
+\boxed{\max\{\Delta C_2(T),\Delta C_3(T)\}>\Delta C_1(T)}\tag{L.2.3}
 $$
 
-§C.6 · 竞争优势取相对能力差。
+这是同一时间预算 $T$ 下的一种可能排序。下标代表三种策略。§C.6.2 比较同一路径中各项的贡献，§C.6.3 比较不同策略的结果。跑输大睡基准另需条件，见 §C.7。
 
-### L.3.1　大睡第三定律推论一
-
-*The First Corollary to the Third Law of the Big Sleep Theory*
+### L.3.1　节省时间与获得时间 · Time Saved and Time Gained
 
 **节省了时间，并不意味着获得了时间。**
 
-Saving time doesn’t mean you get to keep it.
+Time saved is not necessarily time gained.
 
 $$
 \boxed{\Delta T_d=T_s-T_a,\qquad T_s=T_a\ \Longrightarrow\ \Delta T_d=0}\tag{L.3.1}
 $$
 
-§C.9 · 仅核算原任务释放的工时。
+只对原任务释放的时间记账。见 §C.9。
 
-### L.3.2　大睡第三定律推论二
-
-*The Second Corollary to the Third Law of the Big Sleep Theory*
+### L.3.2　时间不变时的自由增长 · Freedom Without Additional Time
 
 **一个人可以在没有获得更多时间的情况下，获得更多的自由。**
 
-You can gain freedom without gaining a single hour.
+One may gain freedom without gaining time.
 
 $$
 \boxed{\Delta T=0,\quad\mathcal S_a\subseteq\mathcal S_b,\quad\Delta T_d(x)>0\ \Longrightarrow\ \Delta F>0}\tag{L.3.2}
 $$
 
-§C.10–C.12 · 保留全部原有安排，新增可行选择。
+原有安排全部保留，某项活动可用的时间严格增加，因而至少新增一种可行安排。见 §C.10 至 §C.12。
 
-### L.3.3　大睡第三定律推论三
+### L.3.3　时间分配的自由 · Freedom of Time Allocation
 
-*The Third Corollary to the Third Law of the Big Sleep Theory*
+**人的自由，在于自己决定如何分配不变的时间成本。**
 
-**时间的成本是绝对的，时间的收益是相对的。**
-
-The cost of time is absolute. The return on time is relative.
+One’s freedom lies in choosing how to allocate the invariant time cost.
 
 $$
-\boxed{T_{\mathrm{cost}}=T,\qquad T_{\mathrm{return}}=U_i(A)}\tag{L.3.3}
+\boxed{
+\begin{gathered}
+0\leq T_d\leq T_{\mathrm{cost}}=\mathrm{const.}\\[6pt]
+F=g(T_d)
+\end{gathered}
+}\tag{L.3.3}
 $$
 
-§C.13–C.14 · 由 P.2 与 D.11 补入时间成本和个体偏好。
+由 L.3、P.2 及 D.9、D.10，等长时段的时间成本相同。第一行限定能自主支配的时长，第二行采用时长模型。具体能选择哪些安排，由式（L.3）刻画。见 §C.8、§C.12、§C.13。
 
-## P.1　大睡第一性原理
-
-*The First Principle of the Big Sleep Theory*
+## P.1　让AI先学原理 · The Principle of Letting AI Learn First
 
 **如果一件事情，你和AI都不会，应当优先考虑让AI去学。**
 
 If neither you nor AI can perform a task, first consider letting AI learn it.
 
-§C.7 · 等待与立即学习的成本比较。
+§C.7 · 比较等待与立即学习的成本。
 
-### P.1.1　大睡第一性原理推论一
+### P.1.1　不学而会 · Capability Without Prior Study
 
-*The First Corollary to the First Principle of the Big Sleep Theory*
-
-**当AI学会一项技能的时候，你有可能同时学会这项技能。**
+**当AI学会一项技能的时候，你有可能同时就会做这件事了。**
 
 When AI acquires a skill, you may gain the ability to perform the task at the same time.
 
@@ -3221,19 +3350,29 @@ The beneficiary of Big Sleep Income need not be the person asleep.
 
 由 D.1、D.2，时段价差可以使清醒的使用者受益。见 §C.7。
 
-## P.2　时间成本不变原理
-
-*The Principle of Invariant Time Cost*
+## P.2　时间成本不变原理 · The Principle of Invariant Time Cost
 
 **每个人每天都必须花掉24小时。**
 
-Everyone must spend 24 hours per day.
+Everybody has to spend twenty-four hours a day.
 
 $$
 \boxed{T_{\mathrm{cost}}^{\mathrm{day}}\equiv24\ \mathrm h}\tag{P.2}
 $$
 
 经典计时下的完整标准日。见 §C.13。
+
+## P.3　时间收益相对原理 · The Principle of Relative Returns on Time
+
+**时间的成本是绝对的，时间的收益是相对的。**
+
+The cost of time is absolute. The return on time is relative.
+
+$$
+\boxed{T_{\mathrm{cost}}=T,\qquad T_{\mathrm{return}}=U_i(A)}\tag{P.3}
+$$
+
+同一时段内，不同观察者可以对同一活动给出不同的评价。比较数值差须约定共同的单位和零点。见 D.11、§C.14。
 
 ---
 
@@ -3248,7 +3387,7 @@ $$
 | C.3 | 分项边际贡献 | C.12 | 自由函数 |
 | C.4 | 能力增量与泰勒展开 | C.13 | 时间成本 |
 | C.5 | 能力的微分形式 | C.14 | 时间收益与个体效用 |
-| C.6 | 外部增长与相对优势 | C.15 | 技术爆炸方程 |
+| C.6 | 外部增长与策略选择 | C.15 | 技术爆炸方程 |
 | C.7 | 收益比较与等待决策 | C.16 | 技术爆炸指数与积分收敛性 |
 | C.8 | 可支配时间函数 | C.17 | 技术等效时间 |
 | C.9 | 节约与再分配 | C.18 | 人生期望长度 |
@@ -3357,46 +3496,73 @@ $$
 
 若 $I$ 在 $t$ 处跳跃，则 $\Delta C=f(I(t^+))-f(I(t^-))$。
 
-## C.6 外部增长与相对优势
+## C.6 外部增长与策略选择
 
-**L.2.1**　设 M.1 成立，停止学习期间自身智能不变，即 $\Delta I_1=0$，$\Delta I_2+\Delta I_3>0$。若 $f$ 严格递增，则
+### C.6.1 自身智能不变时的外部增长
 
-$$
-\Delta C=f(I_a+\Delta I_2+\Delta I_3)-f(I_a)>0.
-$$
+固定任务。对投入向量 $x$，记 $C(x)=f(\Phi(x))$。设两函数连续可微，记第 $j$ 项的边际贡献为 $m_j=f'(I)\Phi_j$。
 
-再由 M.2，
+**L.2.1**　若 $\mathrm d I_1=0$，沿满足 $\Phi_2\,\mathrm d I_2+\Phi_3\,\mathrm d I_3>0$ 的任一可行方向，有
 
 $$
-\Delta C=k(\Delta I_2+\Delta I_3)>0.
-\tag{C.6a}
+\mathrm d C=k(\Phi_2\,\mathrm d I_2+\Phi_3\,\mathrm d I_3)>0
+\quad(k>0).\tag{C.6a}
 $$
 
-**L.2.2**　设外部智能以恒速 $v>0$ 增长，个人可调用的比例固定为 $0<\eta\le1$。经 $s>0$，仅 $I_3$ 增加 $\eta vs$。令 $C_0=f(I_a)>0$。由 M.1、D.3，
+例如，在 $m_3>0$ 的区域仅增加可调用的AI智能。本人可以在此期间睡觉，能力增长的原因是可调用的智能增加。
+
+**L.2.2**　固定时长 $s>0$、初始投入 $x$ 以及用统一尺度表示的外部增长方向 $(0,a_2,a_3)$。各分量非负，已计入本人可调用的比例。只改变共同的增长速度 $v$。
 
 $$
 \begin{aligned}
-R_{BSB}(v)&=\frac{f(I_a+\eta vs)-f(I_a)}{C_0},\\
+x(v)&=x+sv(0,a_2,a_3),\\
+\Delta C(v)&=C(x(v))-C(x),\\
+\frac{\partial\,\Delta C}{\partial v}
+&=s\big[a_2m_2(x(v))+a_3m_3(x(v))\big].
+\end{aligned}\tag{C.6b}
+$$
+
+两项均非负且至少一项为正时，导数为正。若该条件在比较区间内处处成立，即可严格排序。调用受限或能力饱和时，严格不等式可能失效。
+
+若只有AI进步，取 $a_2=0$、$a_3=\eta>0$，并设 $m_3>0$。本人没有追加学习，且 $C_0=C(x)>0$ 时，由 D.3，
+
+$$
 \frac{\partial R_{BSB}}{\partial v}
-&=\frac{\eta s}{C_0}f'(I_a+\eta vs).
-\end{aligned}
+=\frac{s\eta}{C_0}m_3(x(v))>0.\tag{C.6c}
 $$
 
-若 $f'>0$，则 $R_{BSB}$ 随 $v$ 严格递增。在 M.2 下，
+### C.6.2 同一路径上的贡献
+
+**L.2.3　第一层比较**　沿同一条可微路径，外部投入的局部贡献大于自身投入的局部贡献，当且仅当
 
 $$
-R_{BSB}(v)=\frac{k\eta vs}{C_0},\qquad
-\frac{\partial R_{BSB}}{\partial v}=\frac{k\eta s}{C_0}>0.
-\tag{C.6b}
+m_2\,\mathrm d I_2+m_3\,\mathrm d I_3
+>m_1\,\mathrm d I_1.\tag{C.6d}
 $$
 
-**L.2.3**　设个体 $i$ 对 $j$ 的优势为 $G_{ij}=C_i-C_j$。
+例如，各项边际贡献均为 1，变化方向为 $(1,0,2)$，则外部贡献是自身贡献的两倍。有限变化须沿该路径逐项积分。存在交互作用时，分解结果可能依赖路径。即使一次普遍升级贡献最大，下一小时用来学习仍可能最合算。
+
+### C.6.3 同一预算下的策略收益
+
+**L.2.3　第二层比较**　三种策略的初始投入 $x$、准备时间 $T$、费用上限、调用权限、考察期间及外部更新均相同。交付与核验条件相同，只有准备时间的用途不同。
+
+设不做准备时的共同变化为 $b$。以 $x+b$ 为参照，记各策略的额外投入向量为 $u_j(T)$。一种策略可以影响多项投入，能力函数无须可加。
 
 $$
-\Delta G_{ij}=\Delta C_i-\Delta C_j,\qquad
-0<\Delta C_i\le\Delta C_j\ \Longrightarrow\ \Delta G_{ij}\le0.
-\tag{C.6c}
+\Delta C_j(T)=C(x+b+u_j(T))-C(x).\tag{C.6e}
 $$
+
+**算例**　取同一尺度下的特例 $C=I_1+I_2+I_3$，令 $x=(6,0,4)$，$b=(0,0,4)$。假设下列方案均可在一小时内完成。数值仅用于构造例证。
+
+| 一小时的用途 | 额外投入 | 期末能力 | 能力增量 |
+|---|---|---:|---:|
+| 自己学习 | $(1,0,0)$ | 15 | 5 |
+| 安排他人协助 | $(0,2,0)$ | 16 | 6 |
+| 配置AI工具 | $(0,0,3)$ | 17 | 7 |
+
+三种策略都享有同一次升级带来的 4 个单位的增长。本例中，两种调动外部智能的策略都优于自己学习。其他任务的排序及混合策略的最优性仍需另行判断。
+
+不做准备的期末能力为 14。自己学习得到 15，仍然跑赢了基准。因此，式（C.6d）和式（L.2.3）都不足以推出大睡超额收益为负。
 
 ## C.7 收益比较与等待决策
 
@@ -3413,6 +3579,29 @@ $$
 $$
 
 $C_0=0$ 时，改用能力差 $C_T-C_{BSB}$。
+
+### 正收益何时会跑输基准？
+
+若能力对每项投入都单调不减，实际路径的各项期末投入又均不低于基准路径，则由式（C.7b），超额收益非负。两条路径共享的AI升级本身无法颠倒这一排序。
+
+**负迁移反例**　沿用上例的任务和能力函数。两条路径都从 $(6,0,4)$ 出发，升级后 $I_3$ 都达到 8。另设反复练习旧流程会干扰新流程的操作。到同一测试日，练习者在这项任务上的有效自身投入为 5，未练习者仍为 6。这里增加的是对操作表现的假设，未扣除学费或时间价值。
+
+$$
+\begin{aligned}
+C_0&=10,& C_T&=13,& C_{BSB}&=14,\\
+R_T&=30\%,& R_{BSB}&=40\%,&\alpha_{BS}&=-0.10.
+\end{aligned}\tag{C.7b.1}
+$$
+
+实际收益率低于基准 10 个百分点。因此，在允许这种干扰的路径中，
+
+$$
+\boxed{R_T>0\ \not\Rightarrow\ \alpha_{BS}\geq0}.
+$$
+
+此例只证明可能性。两人都通过一次合格测试，既不能说明一方严格跑输，也不能说明二人的生产率相同。闲暇的价值另见 §C.14。
+
+### 时段价差与等待决策
 
 **D.1.1**　两时段的单价为 $p_a>p_b$，用量均为 $q>0$，交付条件相同。设调度与等待费用 $m_a=m_b$，本人全程清醒，睡眠时长记为 $s_{\mathrm{self}}$。节省额为
 
@@ -3550,6 +3739,10 @@ $$
 \tag{C.12d}
 $$
 
+**L.3.3**　固定长度为 $T$ 的时段。由 D.11，无论由谁安排，时间成本都是 $T$。P.2 给出完整标准日的特例。由式（C.8a），本人可支配的时长介于零与 $T$ 之间。若总时长足以确定可行安排集，可用式（L.3a）；若针对单项活动，则用式（C.12b）。
+
+例如，同为八小时。星期五由雇主指定编程任务。星期六本人仍可做同一任务，也可以写自己的软件或去钓鱼。假设原有安排仍可行，且至少有一种新增选择，则由式（C.12a），即使两天都写了八小时程序，星期六的自由也更大。
+
 ## C.13 时间成本
 
 **P.2**　将一个标准日划分为互不重叠的时段 $J_r$，各段时长为 $\lvert J_r\rvert$。
@@ -3562,7 +3755,7 @@ $$
 
 ## C.14 时间收益与个体效用
 
-**L.3.3**　由 D.10 与式（C.12a），自由随可行安排集的扩大而增加。给定有限非空安排集与个体偏好，若原有安排全部保留，则
+**P.3**　由 D.10 与式（C.12a），自由随可行安排集的扩大而增加。给定有限非空安排集与个体偏好，若原有安排全部保留，则
 
 $$
 \mathcal S_a\subseteq\mathcal S_b\quad\Longrightarrow\quad
@@ -3706,6 +3899,38 @@ $$
 
 *Terminology and Index*
 
+## 定律、推论与原理速查
+
+原书中的大睡第一、第二、第三定律分别对应能力定律（L.1）、能力增长定律（L.2）和自由定律（L.3）。正文按定律及推论的次序命名，本文按研究对象命名。例如，L.2.3 即大睡第二定律推论三。两种命名共用同一编号。
+
+| 编号 | 名称 | 章 | 推导 |
+|---|---|---|---|
+| L.1 | 能力定律 | 5 | §C.1–C.2 |
+| L.1.1 | 自身智能 | 5 | §C.3 |
+| L.1.2 | 他人智能 | 5 | §C.3 |
+| L.1.3 | 人工智能 | 5 | §C.3 |
+| L.2 | 能力增长定律 | 6 | §C.4–C.5 |
+| L.2.1 | 自身智能不变时的能力增长 | 6 | §C.6.1 |
+| L.2.2 | 外部智能的增长速度 | 6 | §C.6.1 |
+| L.2.3 | 不同策略的收益 | 7 | §C.6.2–C.6.3, C.7 |
+| L.3 | 自由定律 | 10–11 | §C.8, C.12 |
+| L.3.1 | 节省时间与获得时间 | 10 | §C.9 |
+| L.3.2 | 时间不变时的自由增长 | 11 | §C.10–C.12 |
+| L.3.3 | 时间分配的自由 | 12 | §C.12–C.13 |
+| P.1 | 让AI先学原理 | 3 | §C.7 |
+| P.2 | 时间成本不变原理 | 12 | §C.13 |
+| P.3 | 时间收益相对原理 | 12 | §C.14 |
+
+### 第二定律在大睡场景中的应用
+
+- **L.2.1**　人睡着了，本事也可能见长。
+- **L.2.2**　AI进步越快，睡觉的收益越高。
+- **L.2.3**　有了进步，仍然可能跑输睡眠。
+
+第三句还要比较同一个人不追加学习的结果。仅凭外部智能贡献较大，不能推出大睡超额收益为负。
+
+## 术语
+
 | 术语 | English | 章 | 定义或推导 |
 |---|---|---|---|
 | 大睡猜想 | The Big Sleep Conjecture | 一 | §C.7 · 式（C.7e） |
@@ -3715,19 +3940,20 @@ $$
 | 可支配智能 | Intelligence at One’s Disposal | 五 | D.8 · §C.1 |
 | 轨道跃迁 | Orbital Transition | 五 | 从提高自身智能转向调动他人智能，L.1.1、L.1.2 |
 | 智能互补性定理 | Complementarity Theorem | — | T.1 · §C.3 |
-| 智能转化系数 | Intelligence Conversion Coefficient | 六 | $k=f'(I_a)$ · §C.4 |
+| 智能转化系数 | Intelligence Conversion Coefficient | 六 | $k=f'(I)$ · §C.2、§C.4 |
 | 睡后收入 | Big Sleep Income | 六 | D.1 · L.2.1 |
 | 睡眠套利 | Big Sleep Arbitrage | 六 | D.2 · D.1.1 |
 | 大睡基准收益率 | Big Sleep Benchmark Return | 七 | D.3 · §C.7 |
 | 大睡超额收益 | Big Sleep Alpha | 七 | D.4 · §C.7 · 式（C.7b） |
-| 竞争优势 | Competitive Advantage | 七 | L.2.3 · §C.6 |
+| 外部智能 | External Intelligence | 五至七 | D.8 · §C.6.1–C.6.3 |
 | 被动睡后收入 | Passive Big Sleep Income | 八 | D.5 |
 | 非同行评议 | Non-Peer Review | 九 | D.6 |
 | 可支配时间 | Time at One’s Disposal | 十、十一 | D.9 · §C.8 |
 | 两次分配 | Allocation of Intelligence and Time | 五、十 | D.8、D.9 |
-| 自由 | Freedom | 十、十一 | D.10 · §C.12 |
-| 自由适应性训练 | Adjustment to Freedom | 十二 | 在有限时段内练习自主安排，D.10 |
-| 人类时间相对论 | The Relativity of Human Time | 十二 | P.2 · L.3.3 |
+| 自由 | Freedom | 十至十二 | D.10 · L.3.3 · §C.12 |
+| 自由适应性训练 | Training for Freedom | 十二 | 在有限时段内练习自主安排，D.10 |
+| 人类时间相对论 | The Relativity of Human Time | 十二 | P.2 · P.3 |
+| 时间收益相对原理 | The Principle of Relative Returns on Time | 十二 | P.3 · §C.14 |
 | 时间成本不变原理 | The Principle of Invariant Time Cost | 十二 | P.2 · §C.13 |
 | 个体效用 | Individual Utility | 十二 | D.11 · §C.14 |
 | 技术爆炸 | Technological Explosion | 十三 | M.5 · §C.15 |

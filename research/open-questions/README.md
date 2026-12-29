@@ -2,7 +2,7 @@
 
 [English](#english)
 
-下表沿用《人类进步的数学原理》v1.0.0 的编号。完整条件和公式见[独立附录](../../math/zh-CN/人类进步的数学原理.md#开放问题-open-questions)。这里持续记录进展，已发行版本保留当时的表述。
+下表沿用《人类进步的数学原理》v1.1.0 的编号。完整条件和公式见[独立附录](../../math/zh-CN/人类进步的数学原理.md#开放问题-open-questions)。这里持续记录进展，已发行版本保留当时的表述。
 
 | 编号 | 问题 | 研究入口 | 状态 |
 | --- | --- | --- | --- |
@@ -24,7 +24,7 @@
 
 ### Open questions
 
-These identifiers follow the [standalone appendix](../../math/en/README.md#open-questions), v1.0.0. All seven questions are open.
+These identifiers follow the [standalone appendix](../../math/en/README.md#open-questions), v1.1.0. All seven questions are open.
 
 - **Q.1** Without observing final output, how can we distinguish overlap from complementarity among contributions from oneself, others and AI? (C.3c)
 - **Q.2** Once an old model is retired, how can we reconstruct the control group that undertook no additional learning at the time? (C.7a)

@@ -4,9 +4,7 @@ H2 Kuang
 
 H2 Lab · Institute of Human Progress
 
-Standalone appendix to *The Big Sleep Theory: General Principles of Human Progress in the Age of AI* by H2 Kuang. For independent study.
-
-Read the book at [H2 Lab](https://h2lab.io) or on [GitHub](https://github.com/h2lab-io/the-big-sleep-theory).
+English Edition · v1.1.0
 
 ---
 
@@ -14,11 +12,33 @@ Read the book at [H2 Lab](https://h2lab.io) or on [GitHub](https://github.com/h2
 
 **© 2026 H2 Kuang**
 
-This appendix is licensed under the Creative Commons Attribution–NonCommercial 4.0 International license (CC BY-NC 4.0).
+This is the appendix to *The Big Sleep Theory: General Principles of Human Progress in the Age of AI* by H2 Kuang, issued separately for independent study.
+
+Read the original book · https://h2lab.io
+
+### Mathematical appendix · CC BY-NC 4.0
+
+You may copy, share, translate and adapt the appendix noncommercially, whether it appears in the book or separately.
 
 https://creativecommons.org/licenses/by-nc/4.0/
 
-Commercial use requires separate permission.
+### Sharing and attribution
+
+Credit the author, keep copyright and license notices, link to the source and license, and note all changes. No separate use of brand marks or other repository materials is licensed. Do not imply endorsement or official status.
+
+### Translation and Commercial Licensing
+
+Noncommercial translations, including AI-assisted translations, are welcome under CC BY-NC 4.0. This license does not extend to the main text of the book.
+
+Commercial use of this appendix, including commercial publishing, print sales, commercial translation, audiobook production and distribution, and screen adaptations, requires separate permission. The full license terms govern.
+
+contact@h2lab.io
+
+https://h2lab.io/en/copyright/
+
+https://h2lab.io
+
+https://github.com/h2lab-io/the-big-sleep-theory
 
 ---
 
@@ -80,9 +100,9 @@ There exists a nonhuman intelligence whose learning outcomes can be copied at lo
 
 **D.7 Individual Capability** The acceptable output a person can repeatedly deliver given a task, resource ceiling, time allowance and acceptance criteria. Count someone as able to do the task once the result meets the preset threshold and can be independently verified.
 
-**D.8 Intelligence at One’s Disposal** The intelligence a person can actually draw on for a given task, whether their own, other people’s or AI’s. The first allocation determines which outside capabilities are available.
+**D.8 Intelligence at One’s Disposal** The intelligence a person can actually draw on for a given task, whether their own, other people’s or AI’s. Access determines which outside capabilities count.
 
-**D.9 Time at One’s Disposal** Time a person has both the right and the means to allocate freely. The second allocation determines who controls the time saved. Record total discretionary time separately from time available for a particular activity.
+**D.9 Time at One’s Disposal** Time a person has both the right and the means to allocate freely. Reassignment determines who controls the time saved. Record total discretionary time separately from time available for a particular activity.
 
 **D.10 Freedom** The range of feasible schedules one can freely choose within a given period. Freedom expands if all previous options remain and at least one new option becomes feasible. Inclusion alone cannot rank two sets if neither contains the other.
 
@@ -111,111 +131,131 @@ There exists a nonhuman intelligence whose learning outcomes can be copied at lo
 
 # Appendix B. Laws, Corollaries and Principles
 
-## The Three Laws of the Big Sleep Theory
+## The Three Fundamental Laws
+
+The overview uses the duration model for Law III. The general formulation appears in L.3.
 
 ```math
 \boxed{\begin{aligned}
 \mathrm{I}\qquad C &= f(I) \\[6pt]
-\mathrm{II}\qquad \mathrm d C &= f'(I)\,\mathrm d I \approx k\,\mathrm d I \\[6pt]
+\mathrm{II}\qquad \mathrm d C &= f'(I)\,\mathrm d I = k\,\mathrm d I \\[6pt]
 \mathrm{III}\qquad F &= g(T_d)
 \end{aligned}}
 ```
 
-### L.1 The First Law of the Big Sleep Theory
+### L.1 The Law of Capability
 
-**Your capabilities depend on the intelligence at your disposal.**
+**One’s capabilities depend on the intelligence at one’s disposal.**
 
 ```math
 I=\Phi(I_1,I_2,I_3),\qquad C=f(I).\tag{L.1}
 ```
 
-In the additive case, $I=I_1+I_2+I_3$. See §§C.1–C.2.
+Fix the task, acceptance criteria and resource ceiling. The function $\Phi$ allows overlap, substitution and complementarity. Addition is optional (§C.1).
 
-### L.2 The Second Law of the Big Sleep Theory
+### L.2 The Law of Capability Growth
 
-**The change in your capabilities depends on the change in the intelligence at your disposal.**
-
-```math
-\mathrm d C=f'(I)\,\mathrm d I\approx k\,\mathrm d I.\tag{L.2}
-```
-
-Hold the differentiable capability function $f$ fixed and differentiate L.1. At a reference point $I_a$, write $k=f'(I_a)$. If variation in $f'$ over the interval is negligible, $\Delta C\approx k\Delta I$. Equality holds when $f'$ is constant at $k$. See §§C.4–C.5.
-
-### L.3 The Third Law of the Big Sleep Theory
-
-**Your freedom depends on the time at your disposal.**
+**Gains in one’s capabilities depend on gains in the intelligence at one’s disposal.**
 
 ```math
-T_d(x)=h_x(T,I),\qquad F=g(T_d(x)).\tag{L.3}
+\boxed{\mathrm d C=k\,\mathrm d I},\qquad k=f'(I).\tag{L.2}
 ```
 
-The general form uses total discretionary time. The expression above holds control rights fixed and considers a single activity $x$. Both simplified forms assume the chosen duration determines the feasible set. See §§C.8 and C.12.
+For a fixed differentiable $f$, this identity is exact at the point of evaluation. The slope can vary with $I$. See §C.4 for finite changes and §C.5 for jumps.
+
+### L.3 The Law of Freedom
+
+**One’s freedom depends on the time at one’s disposal.**
+
+In the general model, freedom depends on the schedules open to a person. A single duration suffices only when it determines the relevant choices.
+
+General form
+
+```math
+F=G(\mathcal S).\tag{L.3}
+```
+
+Duration model
+
+```math
+F=g(T_d).\tag{L.3a}
+```
+
+Time available for activity $x$, with other constraints fixed
+
+```math
+T_d(x)=h_x(T,I).\tag{L.3b}
+```
+
+Chapter 10 counts total discretionary time. Chapter 11 asks how much time can be devoted to one activity. Even when total discretionary time is unchanged, the set of feasible schedules can expand. See §§C.8 and C.12.
 
 ## Corollaries
 
-### L.1.1 The First Corollary to the First Law of the Big Sleep Theory
+For L.1 and L.2, fix the task. The strict inequalities in L.1.1–L.1.3 apply where the conversion slope and the relevant partial derivative of the aggregation function are both positive, with other inputs fixed. Outside those regions the contribution may vanish or change sign. For L.3, fix the observation period. “May” asserts existence within the model. External intelligence comprises the help and AI actually available under D.8.
 
-**When you learn, your capabilities can grow.**
+### L.1.1 Personal Intelligence
+
+**One’s own intelligence can enhance one’s capabilities.**
 
 ```math
-\boxed{\Delta I_1>0\ \Longrightarrow\ \Delta C>0}\tag{L.1.1}
+\frac{\partial C}{\partial I_1}=f'(I)\Phi_1>0\tag{L.1.1}
 ```
 
 §C.3 · Hold other inputs fixed. The marginal contribution of your own intelligence is positive.
 
-### L.1.2 The Second Corollary to the First Law of the Big Sleep Theory
+### L.1.2 Others’ Intelligence
 
-**When others learn, your capabilities can grow.**
+**Others’ intelligence can enhance one’s capabilities.**
 
 ```math
-\boxed{\Delta I_2>0\ \Longrightarrow\ \Delta C>0}\tag{L.1.2}
+\frac{\partial C}{\partial I_2}=f'(I)\Phi_2>0\tag{L.1.2}
 ```
 
 §C.3 · Hold other inputs fixed. Others’ intelligence is available to you and has a positive marginal contribution.
 
-### L.1.3 The Third Corollary to the First Law of the Big Sleep Theory
+### L.1.3 Artificial Intelligence
 
-**When an AI agent improves, your capabilities can grow.**
-
-```math
-\boxed{\Delta I_3>0\ \Longrightarrow\ \Delta C>0}\tag{L.1.3}
-```
-
-§C.3 · Hold other inputs fixed. The upgraded AI is available to you and has a positive marginal contribution.
-
-### L.2.1 The First Corollary to the Second Law of the Big Sleep Theory
-
-**Your capabilities can grow even while you take a break from learning.**
+**AI’s intelligence can enhance one’s capabilities.**
 
 ```math
-\boxed{\Delta I_1=0,\quad \Delta I_2+\Delta I_3>0\ \Longrightarrow\ \Delta C>0}\tag{L.2.1}
+\frac{\partial C}{\partial I_3}=f'(I)\Phi_3>0\tag{L.1.3}
 ```
 
-§C.6 · Additive model with strictly increasing capability.
+§C.3 · Hold other inputs fixed. The AI is available to you and has a positive marginal contribution.
 
-### L.2.2 The Second Corollary to the Second Law of the Big Sleep Theory
+### L.2.1 Capability Gains Without Personal Intelligence Growth
 
-**The faster technology advances, the greater the return on sleep.**
+**One may gain in capability without a gain in one’s own intelligence.**
 
 ```math
-\boxed{v_b>v_a\ \Longrightarrow\ R_{BSB}(v_b)>R_{BSB}(v_a)}\tag{L.2.2}
+\boxed{\mathrm d I_1=0,\quad\mathrm d I>0\ \Longrightarrow\ \mathrm d C>0}\tag{L.2.1}
 ```
 
-§§C.6–C.7 · Same period and starting point. Hold the capability function and accessible share fixed. Assume a positive marginal contribution.
+For $k>0$. Section C.6 gives an attainable direction of change.
 
-### L.2.3 The Third Corollary to the Second Law of the Big Sleep Theory
+### L.2.2 The Rate of External Progress
 
-**A gain in capability need not give you a greater competitive advantage.**
+**The faster external intelligence grows, the greater the potential gains in capability.**
 
 ```math
-\boxed{\Delta C_i>0\ \not\Rightarrow\ \Delta(C_i-C_j)>0}\tag{L.2.3}
+\boxed{\frac{\partial\,\Delta C}{\partial v}>0}\tag{L.2.2}
 ```
 
-§C.6 · Measure competitive advantage by the gap in capability.
+Compare growth rates along a fixed external direction, holding the initial inputs, horizon, access and conversion functions fixed. The accessible growth direction must have positive marginal value (§C.6).
 
-### L.3.1 The First Corollary to the Third Law of the Big Sleep Theory
+### L.2.3 Returns to Alternative Strategies
 
-**Saving time doesn’t mean you get to keep it.**
+**One may gain more from external intelligence than from developing one’s own.**
+
+```math
+\boxed{\max\{\Delta C_2(T),\Delta C_3(T)\}>\Delta C_1(T)}\tag{L.2.3}
+```
+
+One possible ordering under a common personal time budget $T$. Subscripts here index policies, not differential terms. Section C.6 constructs a witness. The separate benchmark comparison in §C.7 requires additional conditions.
+
+### L.3.1 Time Saved and Time Gained
+
+**Time saved is not necessarily time gained.**
 
 ```math
 \boxed{\Delta T_d=T_s-T_a,\qquad T_s=T_a\ \Longrightarrow\ \Delta T_d=0}\tag{L.3.1}
@@ -223,9 +263,9 @@ The general form uses total discretionary time. The expression above holds contr
 
 §C.9 · Count only hours freed by the original task.
 
-### L.3.2 The Second Corollary to the Third Law of the Big Sleep Theory
+### L.3.2 Freedom Without Additional Time
 
-**You can gain freedom without gaining a single hour.**
+**One may gain freedom without gaining time.**
 
 ```math
 \boxed{\Delta T=0,\quad\mathcal S_a\subseteq\mathcal S_b,\quad\Delta T_d(x)>0\ \Longrightarrow\ \Delta F>0}\tag{L.3.2}
@@ -233,23 +273,28 @@ The general form uses total discretionary time. The expression above holds contr
 
 §§C.10–C.12 · All previous schedules remain feasible and a new option becomes available.
 
-### L.3.3 The Third Corollary to the Third Law of the Big Sleep Theory
+### L.3.3 Freedom of Time Allocation
 
-**The cost of time is absolute. The return on time is relative.**
+**One’s freedom lies in choosing how to allocate the invariant time cost.**
 
 ```math
-\boxed{T_{\mathrm{cost}}=T,\qquad T_{\mathrm{return}}=U_i(A)}\tag{L.3.3}
+\boxed{
+\begin{gathered}
+0\leq T_d\leq T_{\mathrm{cost}}=\mathrm{const.}\\[6pt]
+F=g(T_d)
+\end{gathered}
+}\tag{L.3.3}
 ```
 
-§§C.13–C.14 · P.2 and D.11 supply the cost of time and individual preferences.
+Read L.3 with P.2 and D.9–D.10. For equal intervals the time cost is fixed. The first line bounds the hours under personal control. The second uses the duration model in (L.3a). The choice of how to spend those hours enters through the feasible schedules in (L.3). See §§C.8, C.12 and C.13.
 
-## P.1 The First Principle of the Big Sleep Theory
+## P.1 The Principle of Letting AI Learn First
 
 **If neither you nor AI can perform a task, first consider letting AI learn it.**
 
 §C.7 · Compare the cost of waiting with that of learning immediately.
 
-### P.1.1 The First Corollary to the First Principle of the Big Sleep Theory
+### P.1.1 Capability Without Prior Study
 
 **When AI acquires a skill, you may gain the ability to perform the task at the same time.**
 
@@ -263,13 +308,23 @@ By D.1 and D.2, a difference in prices across time slots can benefit a user who 
 
 ## P.2 The Principle of Invariant Time Cost
 
-**Everyone must spend 24 hours per day.**
+**Everybody has to spend twenty-four hours a day.**
 
 ```math
 \boxed{T_{\mathrm{cost}}^{\mathrm{day}}\equiv24\ \mathrm h}\tag{P.2}
 ```
 
 A full standard day in classical timekeeping. See §C.13.
+
+## P.3 The Principle of Relative Returns on Time
+
+**The cost of time is absolute. The return on time is relative.**
+
+```math
+\boxed{T_{\mathrm{cost}}=T,\qquad T_{\mathrm{return}}=U_i(A)}\tag{P.3}
+```
+
+For a fixed interval, observers may assign different values to the same activity. Numerical differences require an agreed unit and origin. See D.11 and §C.14.
 
 ---
 
@@ -282,14 +337,14 @@ A full standard day in classical timekeeping. See §C.13.
 | C.3 | Marginal Contributions by Source | C.12 | Freedom Function |
 | C.4 | Changes in Capability and the Taylor Expansion | C.13 | Cost of Time |
 | C.5 | Differential Form of Capability | C.14 | Return on Time and Individual Utility |
-| C.6 | External Growth and Relative Advantage | C.15 | Technological Explosion Equation |
+| C.6 | External Growth and Strategy Choice | C.15 | Technological Explosion Equation |
 | C.7 | Comparing Returns and Deciding Whether to Wait | C.16 | Explosion Exponent and Convergence of the Integral |
 | C.8 | Time at One’s Disposal | C.17 | Technology-Equivalent Time |
 | C.9 | Time Saved and Reallocated | C.18 | Life Expectancy |
 
 ## C.1 Sources of Intelligence at One’s Disposal
 
-**M.1 Additive Model** Under D.8, convert all three inputs to common units and remove overlaps. If the contributions are additive,
+**M.1 Additive Model (optional)** Under D.8, convert all three inputs to common units and remove overlaps. If the contributions are additive,
 
 ```math
 I=\Phi(I_1,I_2,I_3)
@@ -341,7 +396,7 @@ When the mixed partial is positive, additional AI input can raise the marginal p
 
 ## C.4 Changes in Capability and the Taylor Expansion
 
-**L.2** Hold $f$ fixed. By L.1,
+**L.2** Hold $f$ fixed and continuously differentiable on the interval. By L.1,
 
 ```math
 \Delta C=f(I_b)-f(I_a)=\int_{I_a}^{I_b} f'(u)\,du .
@@ -391,50 +446,77 @@ k\sum_{j=1}^3\frac{dI_j}{dt}.
 
 If $I$ jumps at $t$, then $\Delta C=f(I(t^+))-f(I(t^-))$.
 
-## C.6 External Growth and Relative Advantage
+## C.6 External Growth and Strategy Choice
 
-**L.2.1** Assume M.1. While study is suspended, personal intelligence stays constant, so $\Delta I_1=0$. Suppose $\Delta I_2+\Delta I_3>0$. If $f$ is strictly increasing, then
+### C.6.1 External growth with personal intelligence fixed
 
-```math
-\Delta C=f(I_a+\Delta I_2+\Delta I_3)-f(I_a)>0.
-```
+Fix the task and write $C(x)=f(\Phi(x))$ for the input vector $x$. Assume continuously differentiable maps. Write $m_j=f'(I)\Phi_j$ for the marginal contribution of input $j$.
 
-Under M.2 this becomes
+**L.2.1** With $\mathrm d I_1=0$, any feasible direction satisfying $\Phi_2\,\mathrm d I_2+\Phi_3\,\mathrm d I_3>0$ gives
 
 ```math
-\Delta C=k(\Delta I_2+\Delta I_3)>0.
-\tag{C.6a}
+\mathrm d C=k(\Phi_2\,\mathrm d I_2+\Phi_3\,\mathrm d I_3)>0
+\quad(k>0).\tag{C.6a}
 ```
 
-**L.2.2** Suppose external intelligence grows at a constant rate $v>0$ and the accessible fraction is fixed at $0<\eta\le1$. Over $s>0$, only $I_3$ grows, by $\eta vs$. Let $C_0=f(I_a)>0$. By M.1 and D.3,
+For instance, increase accessible AI alone where $m_3>0$. Sleep can occupy the interval without causing the improvement.
+
+**L.2.2** Fix a duration $s>0$, initial inputs $x$ and an external growth direction $(0,a_2,a_3)$ with nonnegative components in fixed units. Each $a_j$ incorporates the accessible share of that source. Only the common rate $v$ varies.
 
 ```math
 \begin{aligned}
-R_{BSB}(v)&=\frac{f(I_a+\eta vs)-f(I_a)}{C_0},\\
+x(v)&=x+sv(0,a_2,a_3),\\
+\Delta C(v)&=C(x(v))-C(x),\\
+\frac{\partial\,\Delta C}{\partial v}
+&=s\big[a_2m_2(x(v))+a_3m_3(x(v))\big].
+\end{aligned}\tag{C.6b}
+```
+
+This derivative is positive if both summands are nonnegative and at least one is positive. Assume this throughout the comparison interval for strict ordering. Blocked access or saturation can remove the strict gain.
+
+For AI alone take $a_2=0$, $a_3=\eta>0$ and $m_3>0$. With no additional study and $C_0=C(x)>0$, D.3 gives
+
+```math
 \frac{\partial R_{BSB}}{\partial v}
-&=\frac{\eta s}{C_0}f'(I_a+\eta vs).
-\end{aligned}
+=\frac{s\eta}{C_0}m_3(x(v))>0.\tag{C.6c}
 ```
 
-If $f'>0$, then $R_{BSB}$ increases strictly with $v$. Under M.2,
+### C.6.2 Contributions along one path
+
+**L.2.3, first comparison.** Along one differentiable path, external sources contribute more locally than the personal source precisely when
 
 ```math
-R_{BSB}(v)=\frac{k\eta vs}{C_0},\qquad
-\frac{\partial R_{BSB}}{\partial v}=\frac{k\eta s}{C_0}>0.
-\tag{C.6b}
+m_2\,\mathrm d I_2+m_3\,\mathrm d I_3
+>m_1\,\mathrm d I_1.\tag{C.6d}
 ```
 
-**L.2.3** Define the advantage of individual $i$ over $j$ as $G_{ij}=C_i-C_j$.
+With unit marginal contributions and direction $(1,0,2)$, the external contribution is twice the personal one. Over a finite smooth path integrate each term along that path. Interactions can make the split path dependent. A common upgrade can dominate this comparison even if studying remains the best use of the next hour.
+
+### C.6.3 Outcomes under equal budgets
+
+**L.2.3, second comparison.** Give all three policies the same initial inputs $x$, preparation time $T$, spending limit, access rights, calendar interval and outside updates. Test the same task under identical delivery and verification constraints. Only the use of preparation time differs.
+
+Let $b$ denote the common change without preparation. Measure the additional input vector $u_j(T)$ for each policy relative to the same endpoint $x+b$. Each vector can affect several inputs. The capability map need not be additive.
 
 ```math
-\Delta G_{ij}=\Delta C_i-\Delta C_j,\qquad
-0<\Delta C_i\le\Delta C_j\ \Longrightarrow\ \Delta G_{ij}\le0.
-\tag{C.6c}
+\Delta C_j(T)=C(x+b+u_j(T))-C(x).\tag{C.6e}
 ```
+
+**Numerical witness.** In common units take the special case $C=I_1+I_2+I_3$, $x=(6,0,4)$ and $b=(0,0,4)$. Suppose these three plans are feasible within one hour. All numbers are illustrative.
+
+| Use of the hour | Additional inputs | Final capability | Gain |
+|:---|:---|---:|---:|
+| Study the task | $(1,0,0)$ | 15 | 5 |
+| Arrange help | $(0,2,0)$ | 16 | 6 |
+| Configure an AI tool | $(0,0,3)$ | 17 | 7 |
+
+Every policy receives the same four units from the upgrade. Both external policies outperform personal study here. The example makes no claim about the best mix or the ranking in other tasks.
+
+The endpoint without preparation is 14. Studying still beats that benchmark. Thus neither (C.6d) nor (L.2.3) establishes negative alpha.
 
 ## C.7 Comparing Returns and Deciding Whether to Wait
 
-**D.3 and D.4** Both groups start at $C_0>0$ and have access to the same technological updates over the same period. Denote their final capabilities by $C_T$ and $C_{BSB}$ respectively.
+**D.3 and D.4** Both paths start at $C_0>0$ and have access to the same technological updates over the same period. Denote their final capabilities by $C_T$ and $C_{BSB}$ respectively.
 
 ```math
 R_T=\frac{C_T-C_0}{C_0},\qquad
@@ -447,6 +529,29 @@ R_{BSB}=\frac{C_{BSB}-C_0}{C_0}.
 ```
 
 When $C_0=0$, use the difference $C_T-C_{BSB}$ instead.
+
+### When can a positive return fall short of the benchmark?
+
+If capability is nondecreasing in every input and actual final inputs weakly dominate benchmark inputs component by component, (C.7b) implies nonnegative alpha. A common AI update alone cannot reverse that ordering.
+
+**Counterexample under negative transfer.** Keep the same task and illustrative map $C=I_1+I_2+I_3$. Both paths start at $(6,0,4)$ and receive the same upgrade to $I_3=8$. Suppose practice with an obsolete procedure interferes with performance under the new procedure. At the fixed test date, effective personal input for this task is 5 after practice and 6 without it. This is an additional assumption about performance. No fee or value of lost time is deducted.
+
+```math
+\begin{aligned}
+C_0&=10,& C_T&=13,& C_{BSB}&=14,\\
+R_T&=30\%,& R_{BSB}&=40\%,&\alpha_{BS}&=-0.10.
+\end{aligned}\tag{C.7b.1}
+```
+
+The shortfall is ten percentage points. Over the class of paths allowing such interference,
+
+```math
+\boxed{R_T>0\ \not\Rightarrow\ \alpha_{BS}\geq0}.
+```
+
+This proves possibility, not prevalence. A tie on a pass/fail test shows neither a strict shortfall nor equality of underlying productivity. The value of leisure is a different question (§C.14).
+
+### Price differences and the decision to wait
 
 **D.1.1** Unit prices in two time slots satisfy $p_a>p_b$. Usage is $q>0$ in each, with identical delivery terms. Assume equal scheduling and waiting costs $m_a=m_b$. The user remains awake throughout. Denote the user’s sleep duration by $s_{\mathrm{self}}$. Savings are
 
@@ -584,6 +689,10 @@ Under M.4, if $I_a<I_*\le I_b$ and every prior schedule remains feasible, (C.11b
 \tag{C.12d}
 ```
 
+**L.3.3** Fix an interval of length T. By D.11, the time cost is T regardless of who decides how to spend it. P.2 gives the special case of a full day. By (C.8a), the part under personal control lies between zero and T. If total discretionary time alone determines the feasible schedules, write the freedom index as a function of that duration, as in (L.3a). The same reasoning for a single activity gives (C.12b).
+
+To see why the choice matters, fix a single eight-hour block. On Friday the employer assigns a coding task. On Saturday the programmer can still do that task, work on a personal app or go fishing. The original schedule remains feasible, so (C.12a) gives strictly greater freedom even if the person codes for eight hours in both cases.
+
 ## C.13 Cost of Time
 
 **P.2** Partition a standard day into disjoint intervals $J_r$ of duration $\lvert J_r\rvert$.
@@ -596,7 +705,7 @@ T_{\mathrm{cost}}^{\mathrm{day}}=\sum_r |J_r|
 
 ## C.14 Return on Time and Individual Utility
 
-**L.3.3** By D.10 and (C.12a), freedom increases as the feasible set expands. Given a finite nonempty set of schedules and individual preferences, if all previous schedules remain feasible, then
+**P.3** By D.10 and (C.12a), freedom increases as the feasible set expands. Given a finite nonempty set of schedules and individual preferences, if all previous schedules remain feasible, then
 
 ```math
 \mathcal S_a\subseteq\mathcal S_b\quad\Longrightarrow\quad
@@ -736,6 +845,38 @@ M.5 specifies no distribution for $L$.
 
 # Appendix D. Terminology and Index
 
+## Laws, Corollaries and Principles at a Glance
+
+The First, Second and Third Laws of the Big Sleep Theory correspond to the Law of Capability (L.1), the Law of Capability Growth (L.2) and the Law of Freedom (L.3), respectively. For example, L.2.3 is the Third Corollary to the Second Law of the Big Sleep Theory. The same reference numbers apply throughout.
+
+| Ref. | General formulation | Chapter | Derivation |
+|---|---|---|---|
+| L.1 | The Law of Capability | 5 | §C.1–C.2 |
+| L.1.1 | Personal Intelligence | 5 | §C.3 |
+| L.1.2 | Others’ Intelligence | 5 | §C.3 |
+| L.1.3 | Artificial Intelligence | 5 | §C.3 |
+| L.2 | The Law of Capability Growth | 6 | §C.4–C.5 |
+| L.2.1 | Capability Gains Without Personal Intelligence Growth | 6 | §C.6.1 |
+| L.2.2 | The Rate of External Progress | 6 | §C.6.1 |
+| L.2.3 | Returns to Alternative Strategies | 7 | §C.6.2–C.6.3, C.7 |
+| L.3 | The Law of Freedom | 10–11 | §C.8, C.12 |
+| L.3.1 | Time Saved and Time Gained | 10 | §C.9 |
+| L.3.2 | Freedom Without Additional Time | 11 | §C.10–C.12 |
+| L.3.3 | Freedom of Time Allocation | 12 | §C.12–C.13 |
+| P.1 | The Principle of Letting AI Learn First | 3 | §C.7 |
+| P.2 | The Principle of Invariant Time Cost | 12 | §C.13 |
+| P.3 | The Principle of Relative Returns on Time | 12 | §C.14 |
+
+### Big Sleep Applications
+
+- **L.2.1** One may gain in one’s sleep.
+- **L.2.2** The faster AI advances, the greater the return on sleep.
+- **L.2.3** One may gain and yet underperform sleep.
+
+The sleep benchmark in Chapter 7 adds a counterfactual comparison. A greater contribution from external intelligence alone does not imply negative alpha.
+
+## Terminology
+
 | Term | Chapter | Definition or derivation |
 |---|---|---|
 | The Big Sleep Conjecture | 1 | §C.7 · Eq. (C.7e) |
@@ -745,20 +886,21 @@ M.5 specifies no distribution for $L$.
 | Intelligence at One’s Disposal | 5 | D.8 · §C.1 |
 | Orbital Transition | 5 | From improving one’s own intelligence to drawing on others’ intelligence (L.1.1, L.1.2) |
 | Complementarity Theorem | — | T.1 · §C.3 |
-| Intelligence Conversion Coefficient | 6 | $k=f'(I_a)$ · §C.4 |
+| Intelligence Conversion Coefficient | 6 | $k=f'(I)$ · §§C.2, C.4 |
 | Big Sleep Income | 6 | D.1 · L.2.1 |
 | Big Sleep Arbitrage | 6 | D.2 · D.1.1 |
 | Big Sleep Benchmark Return | 7 | D.3 · §C.7 |
 | Big Sleep Alpha | 7 | D.4 · §C.7 · Eq. (C.7b) |
-| Competitive Advantage | 7 | L.2.3 · §C.6 |
+| External Intelligence | 5–7 | D.8 · §§C.6.1–C.6.3 |
 | Passive Big Sleep Income | 8 | D.5 |
 | Non-Peer Review | 9 | D.6 |
 | Time at One’s Disposal | 10, 11 | D.9 · §C.8 |
 | Allocation of Intelligence and Time | 5, 10 | D.8, D.9 |
-| Freedom | 10, 11 | D.10 · §C.12 |
-| Adjustment to Freedom | 12 | Practicing how to allocate a finite interval freely (D.10) |
-| The Relativity of Human Time | 12 | P.2 · L.3.3 |
+| Freedom | 10–12 | D.10 · L.3.3 · §C.12 |
+| Training for Freedom | 12 | Practicing how to allocate a finite interval freely (D.10) |
+| The Relativity of Human Time | 12 | P.2 · P.3 |
 | The Principle of Invariant Time Cost | 12 | P.2 · §C.13 |
+| The Principle of Relative Returns on Time | 12 | P.3 · §C.14 |
 | Individual Utility | 12 | D.11 · §C.14 |
 | Technological Explosion | 13 | M.5 · §C.15 |
 | Technological Explosion Exponent | 13 | M.5 · §C.16 |

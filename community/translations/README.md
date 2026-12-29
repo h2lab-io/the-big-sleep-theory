@@ -33,6 +33,6 @@ For an authorized community edition, identify it as an unofficial translation. S
 
 **Example credit for an appendix translation**
 
-> Mathematical Principles of Human Progress, by H2 Kuang, appendix to [The Big Sleep Theory](https://github.com/h2lab-io/the-big-sleep-theory), Chinese edition v1.0.0. © 2026 H2 Kuang. Original licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Unofficial translation into [language] by [translator], [date]. Changes made [describe translation and any other changes].
+> Mathematical Principles of Human Progress, by H2 Kuang, appendix to [The Big Sleep Theory](https://github.com/h2lab-io/the-big-sleep-theory), Chinese edition v1.1.0. © 2026 H2 Kuang. Original licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Unofficial translation into [language] by [translator], [date]. Changes made [describe translation and any other changes].
 
 [Contribution rules](../../CONTRIBUTING.md#english) · [Copyright and permissions](../../LICENSE.md#english)

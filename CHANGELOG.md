@@ -2,6 +2,10 @@
 
 [English](#english)
 
+## v1.1.0 · 中英文版
+
+首次发布英文全书，修订中文第六、八章。同步更新两种语言的数学附录、公式、版权说明与排版。
+
 ## v1.0.0 · 中文第一版
 
 - 《大睡理论：AI时代人类进步的一般原理》收录十三章正文和完整附录。
@@ -15,6 +19,10 @@
 ---
 
 ## English
+
+### v1.1.0 · English and Chinese editions
+
+First complete English edition. Revised Chapters 6 and 8 in Chinese. Updated mathematical appendices, formulas, licensing notices and typography in both languages.
 
 ### v1.0.0 · First Chinese edition
 
